@@ -3,7 +3,7 @@
 Un site static, într-un singur fișier, despre ce se întâmplă cu oamenii din jurul unei persoane
 dependente de alcool — și despre ce se poate schimba, începând cu ei.
 
-**Live:** _(se completează după activarea GitHub Pages)_
+**Live:** https://alindrimbu-brico.github.io/roluri-familia-alcoolicului/
 
 ---
 
@@ -38,8 +38,8 @@ Un singur fișier `index.html`, fără build, fără dependențe de rulare, făr
 Fișierul se deschide direct în browser:
 
 ```bash
-git clone https://github.com/UTILIZATOR/REPO.git
-cd REPO
+git clone https://github.com/alindrimbu-brico/roluri-familia-alcoolicului.git
+cd roluri-familia-alcoolicului
 # deschide index.html în browser
 ```
 
