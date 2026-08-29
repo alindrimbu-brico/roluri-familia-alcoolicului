@@ -1,0 +1,1427 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="Roluri în familia alcoolicului">
+<meta property="og:description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Roluri în familia alcoolicului">
+<meta name="twitter:description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<title>Roluri în familia alcoolicului</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Alegreya+Sans+SC:wght@400;500;700&display=swap">
+
+<style>
+/* ---------- tokens: light is the base, both themes defined ---------- */
+:root {
+  --bg:        #E7EAE7;
+  --bg-deep:   #DDE1DD;
+  --surface:   #F6F8F6;
+  --surface-2: #EFF2EF;
+  --ink:       #1A211E;
+  --ink-soft:  #3A443F;
+  --muted:     #5D6864;
+  --faint:     #8A948F;
+  --line:      #CFD6D1;
+  --line-soft: #DFE4E0;
+  --accent:    #9A6C1F;
+  --accent-ink:#7C560F;
+  --accent-wash:#F0E7D5;
+  --shadow:    0 1px 2px rgba(26,33,30,.05), 0 8px 28px -18px rgba(26,33,30,.35);
+
+  --r-dep: #7C6A60;
+  --r-fac: #4F7458;
+  --r-ero: #8E7028;
+  --r-tap: #99504C;
+  --r-pie: #4C6B85;
+  --r-mas: #75588A;
+
+  --thread: #B4BDB7;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:        #121614;
+    --bg-deep:   #0D110F;
+    --surface:   #1A201D;
+    --surface-2: #212825;
+    --ink:       #E8ECE8;
+    --ink-soft:  #D0D7D2;
+    --muted:     #9DA8A2;
+    --faint:     #77827C;
+    --line:      #2C3531;
+    --line-soft: #232B27;
+    --accent:    #D9AC5B;
+    --accent-ink:#EAC177;
+    --accent-wash:#2A2418;
+    --shadow:    0 1px 2px rgba(0,0,0,.4), 0 10px 34px -18px rgba(0,0,0,.8);
+
+    --r-dep: #C3A492;
+    --r-fac: #8CBD9B;
+    --r-ero: #DCB463;
+    --r-tap: #DE928C;
+    --r-pie: #93B5D0;
+    --r-mas: #C1A2D2;
+
+    --thread: #3B453F;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #121614;
+  --bg-deep:   #0D110F;
+  --surface:   #1A201D;
+  --surface-2: #212825;
+  --ink:       #E8ECE8;
+  --ink-soft:  #D0D7D2;
+  --muted:     #9DA8A2;
+  --faint:     #77827C;
+  --line:      #2C3531;
+  --line-soft: #232B27;
+  --accent:    #D9AC5B;
+  --accent-ink:#EAC177;
+  --accent-wash:#2A2418;
+  --shadow:    0 1px 2px rgba(0,0,0,.4), 0 10px 34px -18px rgba(0,0,0,.8);
+
+  --r-dep: #C3A492;
+  --r-fac: #8CBD9B;
+  --r-ero: #DCB463;
+  --r-tap: #DE928C;
+  --r-pie: #93B5D0;
+  --r-mas: #C1A2D2;
+
+  --thread: #3B453F;
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.62;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
+
+h1, h2, h3, h4 {
+  font-family: Alegreya, Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  color: var(--ink);
+  text-wrap: balance;
+  line-height: 1.15;
+  margin: 0;
+}
+p { margin: 0; }
+a { color: inherit; }
+
+.eyebrow {
+  font-family: "Alegreya Sans SC", "Alegreya Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-size: .74rem;
+  font-weight: 700;
+  color: var(--faint);
+}
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.prose { max-width: 64ch; display: flex; flex-direction: column; gap: 1.05em; }
+.prose p { color: var(--ink-soft); }
+.lead { font-size: 1.16rem; color: var(--ink-soft); }
+
+:where(a, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.topbar-inner {
+  max-width: 1080px; margin: 0 auto; padding: 10px 24px;
+  display: flex; align-items: center; gap: 18px;
+}
+.brand {
+  font-family: Alegreya, serif; font-size: 1.02rem; font-weight: 500;
+  white-space: nowrap; letter-spacing: .01em;
+}
+.brand span { color: var(--faint); }
+.navchips {
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+  margin-left: auto; min-width: 0; -webkit-overflow-scrolling: touch;
+}
+.navchips::-webkit-scrollbar { display: none; }
+.navchips a {
+  font-family: "Alegreya Sans SC", sans-serif;
+  text-transform: uppercase; letter-spacing: .1em; font-size: .7rem; font-weight: 500;
+  color: var(--muted); text-decoration: none;
+  padding: 6px 10px; border-radius: 999px; white-space: nowrap;
+  transition: background .2s, color .2s;
+}
+.navchips a:hover { background: var(--surface-2); color: var(--ink); }
+.navchips a.on { color: var(--accent-ink); background: var(--accent-wash); }
+@media (max-width: 700px) { .brand { display: none; } .navchips { margin-left: 0; } }
+
+/* ---------- hero ---------- */
+.hero { padding: 88px 0 64px; border-bottom: 1px solid var(--line-soft); }
+.hero h1 {
+  font-size: clamp(2.6rem, 7vw, 4.6rem);
+  font-weight: 500; letter-spacing: -.015em; margin: 18px 0 26px;
+}
+.hero h1 em { font-style: italic; color: var(--accent-ink); }
+.hero .lead { max-width: 60ch; }
+.hero-note {
+  margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line);
+  max-width: 60ch; font-size: .94rem; color: var(--muted);
+}
+
+/* ---------- sections ---------- */
+section { padding: 76px 0; border-bottom: 1px solid var(--line-soft); }
+.sec-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: 34px; max-width: 68ch; }
+.sec-head h2 { font-size: clamp(1.85rem, 3.6vw, 2.6rem); }
+.sec-head p { color: var(--muted); max-width: 64ch; }
+
+/* ---------- mobile / diagram ---------- */
+.mobile-frame {
+  margin: 30px 0 12px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+.mobile-inner { min-width: 620px; padding: 8px 10px 4px; }
+#mobile { width: 100%; height: auto; display: block; }
+#mobile .thread { stroke: var(--thread); stroke-width: 1.6; fill: none; }
+#mobile .bar { stroke: var(--thread); stroke-width: 2.6; stroke-linecap: round; }
+#mobile .anchor { fill: var(--thread); }
+#mobile .node { cursor: pointer; }
+#mobile .node circle.disc { transition: transform .25s ease, opacity .25s ease; transform-box: fill-box; transform-origin: center; }
+#mobile .node:hover circle.disc, #mobile .node:focus-visible circle.disc { transform: scale(1.09); }
+#mobile .node circle.halo { fill: none; stroke-width: 1.5; opacity: 0; transition: opacity .25s; }
+#mobile .node:hover circle.halo, #mobile .node:focus-visible circle.halo { opacity: .55; }
+#mobile text.lbl {
+  font-family: "Alegreya Sans SC", sans-serif; font-size: 15px; letter-spacing: .05em;
+  fill: var(--ink-soft); text-anchor: middle; text-transform: uppercase;
+}
+#mobile text.sub {
+  font-family: "Alegreya Sans", sans-serif; font-size: 12.5px;
+  fill: var(--faint); text-anchor: middle; font-style: italic;
+}
+.sway-a { animation: swayA 13s ease-in-out infinite; }
+.sway-b { animation: swayB 9s ease-in-out infinite; }
+.sway-c { animation: swayC 11s ease-in-out infinite; }
+@keyframes swayA { 0%,100% { transform: rotate(-.7deg);} 50% { transform: rotate(.7deg);} }
+@keyframes swayB { 0%,100% { transform: rotate(1.5deg);} 50% { transform: rotate(-1.5deg);} }
+@keyframes swayC { 0%,100% { transform: rotate(-1.1deg);} 50% { transform: rotate(1.1deg);} }
+.caption { font-size: .88rem; color: var(--faint); font-style: italic; max-width: 60ch; }
+
+/* ---------- rules cards ---------- */
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 8px; }
+.rule {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 10px;
+}
+.rule h3 { font-size: 1.5rem; font-style: italic; }
+.rule p { font-size: .95rem; color: var(--muted); }
+
+/* ---------- roles ---------- */
+.roles-tools { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.btn {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .1em; font-size: .72rem; font-weight: 700;
+  background: transparent; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 7px 16px; cursor: pointer; transition: all .2s;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-wash); }
+
+.roles { display: flex; flex-direction: column; gap: 12px; }
+.role {
+  background: var(--surface); border: 1px solid var(--line);
+  border-left: 3px solid var(--rc); border-radius: 3px; overflow: hidden;
+}
+.role[open] { background: var(--surface-2); }
+.role > summary {
+  list-style: none; cursor: pointer; padding: 20px 22px;
+  display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+}
+.role > summary::-webkit-details-marker { display: none; }
+.role > summary:hover .rname { color: var(--rc); }
+.rname { font-family: Alegreya, serif; font-size: 1.5rem; font-weight: 500; transition: color .2s; }
+.rwho {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .1em; font-size: .68rem; color: var(--faint);
+  border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px;
+}
+.rline { flex-basis: 100%; color: var(--muted); font-size: .97rem; font-style: italic; }
+.rbody { padding: 0 22px 26px; display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); }
+.rblock { display: flex; flex-direction: column; gap: 7px; }
+.rblock h4 {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .11em; font-size: .7rem; font-weight: 700; color: var(--rc);
+}
+.rblock p, .rblock li { font-size: .95rem; color: var(--ink-soft); }
+.rblock ul { margin: 0; padding-left: 1.05em; display: flex; flex-direction: column; gap: 4px; }
+.rquote {
+  grid-column: 1 / -1; margin: 0; padding: 16px 20px;
+  border-left: 2px solid var(--rc); background: var(--bg-deep);
+  font-family: Alegreya, serif; font-style: italic; font-size: 1.12rem; color: var(--ink-soft);
+}
+.role.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--rc) 55%, transparent); } 100% { box-shadow: 0 0 0 16px transparent; } }
+
+/* ---------- karpman ---------- */
+.karp { display: grid; grid-template-columns: minmax(280px, 400px) 1fr; gap: 40px; align-items: center; }
+@media (max-width: 780px) { .karp { grid-template-columns: 1fr; gap: 24px; } }
+#tri { width: 100%; height: auto; }
+#tri .edge { fill: none; stroke: var(--line); stroke-width: 1.5; }
+#tri .knode { cursor: pointer; }
+#tri .knode circle { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; transition: all .22s; }
+#tri .knode text {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+  font-size: 12.5px; fill: var(--muted); text-anchor: middle; transition: fill .22s;
+}
+#tri .spin-head { fill: var(--faint); stroke: none; opacity: .7; }
+#tri .knode:hover circle, #tri .knode.on circle { fill: var(--accent-wash); stroke: var(--accent); }
+#tri .knode:hover text, #tri .knode.on text { fill: var(--accent-ink); }
+#tri .spin { fill: none; stroke: var(--faint); stroke-width: 1.2; stroke-dasharray: 4 5; opacity: .7; }
+.karp-panel {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 12px; min-height: 210px;
+}
+.karp-panel h3 { font-size: 1.5rem; }
+.karp-panel p { color: var(--ink-soft); font-size: .97rem; }
+
+/* ---------- acoa list ---------- */
+.traits { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+.trait { background: var(--bg); padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; }
+.trait strong { font-family: Alegreya, serif; font-size: 1.14rem; font-weight: 500; }
+.trait span { font-size: .92rem; color: var(--muted); }
+
+/* ---------- healing ---------- */
+.threeC { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 6px 0 20px; }
+.c-card {
+  border: 1px solid var(--accent); border-radius: 3px; background: var(--accent-wash);
+  padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 6px;
+}
+.c-card b { font-family: Alegreya, serif; font-size: 1.25rem; font-weight: 500; color: var(--accent-ink); }
+.c-card span { font-size: .92rem; color: var(--ink-soft); }
+.steps { display: flex; flex-direction: column; gap: 0; margin-top: 10px; }
+.step { display: grid; grid-template-columns: auto 1fr; gap: 20px; padding: 22px 0; border-top: 1px solid var(--line-soft); }
+.step:last-child { border-bottom: 1px solid var(--line-soft); }
+.step-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-top: 11px; }
+.step h4 { font-family: Alegreya, serif; font-size: 1.28rem; font-weight: 500; margin-bottom: 5px; }
+.step p { color: var(--muted); font-size: .96rem; }
+
+/* ---------- quiz ---------- */
+.quiz { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 30px 28px 32px; box-shadow: var(--shadow); }
+.qitems { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px; margin: 20px 0 24px; }
+.qitem {
+  display: flex; gap: 12px; align-items: flex-start; cursor: pointer;
+  padding: 13px 15px; border: 1px solid var(--line-soft); border-radius: 3px;
+  background: var(--bg); transition: border-color .2s, background .2s;
+  font-size: .95rem; color: var(--ink-soft);
+}
+.qitem:hover { border-color: var(--faint); }
+.qitem input { margin: 5px 0 0; accent-color: var(--accent); width: 15px; height: 15px; flex: none; }
+.qitem.picked { border-color: var(--accent); background: var(--accent-wash); }
+.qactions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+#qresult { margin-top: 22px; display: none; flex-direction: column; gap: 14px; }
+#qresult.show { display: flex; }
+.qhit { border-left: 3px solid var(--rc); background: var(--bg-deep); padding: 16px 20px; display: flex; flex-direction: column; gap: 5px; }
+.qhit b { font-family: Alegreya, serif; font-size: 1.25rem; font-weight: 500; color: var(--rc); }
+.qhit span { font-size: .93rem; color: var(--muted); }
+.qhit a { color: var(--accent-ink); }
+
+/* ---------- resources ---------- */
+.res { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+.res-card { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+.res-card h3 { font-size: 1.3rem; }
+.res-card p { font-size: .93rem; color: var(--muted); }
+.res-card .meta { font-family: "Alegreya Sans", sans-serif; font-size: .93rem; color: var(--ink-soft); }
+.res-card .meta a { color: var(--accent-ink); text-underline-offset: 3px; }
+.urgent { border: 1px solid var(--r-tap); background: color-mix(in srgb, var(--r-tap) 8%, var(--surface)); }
+.urgent h3 { color: var(--r-tap); }
+
+/* ---------- bara de progres + buton sus ---------- */
+.progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
+.progress i { display: block; height: 100%; width: 0; background: var(--accent); }
+.totop {
+  position: fixed; right: 20px; bottom: 20px; width: 46px; height: 46px;
+  border-radius: 50%; border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink-soft); cursor: pointer; box-shadow: var(--shadow);
+  display: grid; place-items: center; z-index: 60;
+  opacity: 0; pointer-events: none; transform: translateY(10px);
+  transition: opacity .25s, transform .25s, border-color .2s, color .2s;
+}
+.totop.on { opacity: 1; pointer-events: auto; transform: none; }
+.totop:hover { border-color: var(--accent); color: var(--accent-ink); }
+.totop svg { width: 17px; height: 17px; }
+
+/* ---------- Minnesota ---------- */
+section.mn {
+  margin: 66px -24px -76px; padding: 58px 24px 40px;
+  background: var(--bg-deep); border-top: 1px solid var(--line); border-bottom: none;
+}
+.mn-head { max-width: 68ch; display: flex; flex-direction: column; gap: 12px; margin-bottom: 26px; }
+.mn-head h3 { font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
+.mn h4.mn-h {
+  font-family: Alegreya, serif; font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 500;
+  margin: 54px 0 10px;
+}
+.mn-sub { color: var(--muted); max-width: 64ch; font-size: .96rem; margin-bottom: 20px; }
+
+.beliefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(238px, 1fr)); gap: 14px; }
+.belief {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px;
+}
+.belief b { font-family: Alegreya, serif; font-size: 1.14rem; font-weight: 500; }
+.belief span { font-size: .92rem; color: var(--muted); }
+
+.phases { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.phase { display: grid; grid-template-columns: 46px 1fr; gap: 18px; padding: 24px 0; border-top: 1px solid var(--line); }
+.phase:last-child { border-bottom: 1px solid var(--line); }
+.phase .num {
+  font-family: Alegreya, serif; font-size: 1.55rem; color: var(--accent-ink);
+  font-variant-numeric: tabular-nums; line-height: 1.05;
+}
+.phase-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.phase h5 { font-family: Alegreya, serif; font-size: 1.22rem; font-weight: 500; margin: 0; }
+.phase .dur {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase; letter-spacing: .1em;
+  font-size: .67rem; color: var(--faint); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px;
+}
+.phase p { font-size: .95rem; color: var(--muted); margin-top: 7px; }
+
+.day { display: grid; grid-template-columns: 76px 1fr; }
+.day > * { padding: 11px 0; border-top: 1px solid var(--line-soft); }
+.day .t { font-variant-numeric: tabular-nums; color: var(--accent-ink); font-size: .9rem; padding-right: 14px; }
+.day .a { font-size: .95rem; color: var(--ink-soft); }
+.day .a i { font-style: normal; color: var(--muted); }
+
+/* stepper */
+.stepper { display: grid; grid-template-columns: 262px 1fr; gap: 26px; align-items: start; }
+@media (max-width: 880px) { .stepper { grid-template-columns: 1fr; gap: 18px; } }
+.st-list { display: flex; flex-direction: column; gap: 18px; position: sticky; top: 96px; }
+@media (max-width: 880px) { .st-list { position: static; } }
+.st-group { display: flex; flex-direction: column; gap: 8px; }
+.st-group .eyebrow { font-size: .64rem; letter-spacing: .12em; }
+.st-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.st-btn {
+  width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line);
+  background: var(--surface); color: var(--muted);
+  font-family: "Alegreya Sans", sans-serif; font-size: .95rem; font-variant-numeric: tabular-nums;
+  cursor: pointer; transition: background .2s, border-color .2s, color .2s;
+}
+.st-btn:hover { border-color: var(--accent); color: var(--accent-ink); }
+.st-btn[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 700; }
+
+.st-panel {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 4px;
+  padding: 28px 28px 26px; display: flex; flex-direction: column; gap: 20px;
+}
+.st-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.st-n { font-family: Alegreya, serif; font-size: 2.5rem; line-height: 1; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.st-text {
+  font-family: Alegreya, serif; font-style: italic; font-size: 1.16rem; line-height: 1.45;
+  color: var(--ink); border-left: 2px solid var(--accent); padding-left: 18px;
+}
+.st-blocks { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px 24px; }
+.st-blocks .st-b:last-child { grid-column: 1 / -1; }
+.st-b { display: flex; flex-direction: column; gap: 6px; }
+.st-b h6 {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase; letter-spacing: .11em;
+  font-size: .69rem; font-weight: 700; color: var(--accent-ink); margin: 0;
+}
+.st-b p { font-size: .95rem; color: var(--ink-soft); }
+.st-fam { border-top: 1px solid var(--line); padding-top: 18px; display: flex; flex-direction: column; gap: 6px; }
+.st-fam h6 {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase; letter-spacing: .11em;
+  font-size: .69rem; font-weight: 700; color: var(--r-fac); margin: 0;
+}
+.st-fam p { font-size: .95rem; color: var(--ink-soft); }
+.st-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.st-nav .pos { font-size: .85rem; color: var(--faint); font-variant-numeric: tabular-nums; }
+
+/* dovezi */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(212px, 1fr)); gap: 16px; }
+.stat {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 3px;
+  padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 7px;
+}
+.stat .fig { font-family: Alegreya, serif; font-size: 2.3rem; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.stat .lab { font-size: .93rem; color: var(--muted); }
+
+.limits { display: flex; flex-direction: column; gap: 16px; }
+.limit { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; }
+.limit .mk { color: var(--r-tap); font-size: 1.1rem; line-height: 1.4; }
+.limit p { font-size: .95rem; color: var(--ink-soft); }
+.limit b { font-weight: 500; color: var(--ink); }
+
+.checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(285px, 1fr)); gap: 10px; }
+.check {
+  display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start;
+  background: var(--surface); border: 1px solid var(--line-soft); border-radius: 3px;
+  padding: 14px 16px; font-size: .93rem; color: var(--ink-soft);
+}
+.check .mk { color: var(--r-fac); line-height: 1.5; }
+
+/* ---------- footer ---------- */
+footer { background: var(--bg-deep); border-top: 1px solid var(--line); padding: 58px 0 38px; }
+.foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.3fr; gap: 36px; }
+@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 30px; } }
+@media (max-width: 540px) { .foot-grid { grid-template-columns: 1fr; } }
+.foot-col { display: flex; flex-direction: column; gap: 12px; }
+.foot-col h4 {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase; letter-spacing: .12em;
+  font-size: .69rem; font-weight: 700; color: var(--faint); margin: 0;
+}
+.foot-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.foot-col li { font-size: .9rem; color: var(--muted); }
+.foot-col a { color: var(--muted); text-decoration: none; }
+.foot-col a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.foot-mark { font-family: Alegreya, serif; font-size: 1.24rem; font-weight: 500; color: var(--ink); }
+.foot-mark span { color: var(--faint); }
+.foot-col .desc { font-size: .9rem; color: var(--muted); max-width: 34ch; }
+.foot-col .tel { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+.foot-bottom {
+  margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.foot-bottom p { font-size: .85rem; color: var(--muted); max-width: 82ch; }
+.foot-bottom strong { color: var(--muted); font-weight: 500; }
+.foot-meta { display: flex; gap: 18px; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-top: 6px; }
+</style>
+<style>
+/* reset minimal (echivalentul învelișului din Artifacts) */
+html { color-scheme: light dark; }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Roluri în familia <span>alcoolicului</span></div>
+    <nav class="navchips" aria-label="Cuprins">
+      <a href="#sistem">Sistemul</a>
+      <a href="#reguli">Regulile</a>
+      <a href="#roluri">Rolurile</a>
+      <a href="#triunghi">Triunghiul</a>
+      <a href="#adulti">Copiii adulți</a>
+      <a href="#vindecare">Vindecarea</a>
+      <a href="#minnesota">Minnesota</a>
+      <a href="#test">Recunoaștere</a>
+      <a href="#resurse">Ajutor</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero" id="top">
+    <div class="eyebrow">Un ghid despre familiile în care se bea</div>
+    <h1>Nu bea o singură persoană. Se <em>reorganizează</em> o familie întreagă.</h1>
+    <div class="prose">
+      <p class="lead">În jurul unei persoane care bea, ceilalți nu rămân neschimbați. Fiecare ajunge, fără să aleagă vreodată asta, într-un rol: cel care acoperă, cel care performează, cel care se ceartă, cel care dispare, cel care face glume. Rolurile țin familia în picioare — și, în același timp, țin băutura la locul ei.</p>
+      <p>Pagina aceasta descrie rolurile, ce se află sub fiecare, ce le costă pe persoanele care le poartă și ce se schimbă când cineva începe să iasă din ele. Este scrisă pentru oameni care trăiesc sau au trăit lucrurile astea, nu pentru un cabinet.</p>
+    </div>
+    <p class="hero-note">Rolurile de mai jos sunt o hartă, nu un diagnostic. Sunt un limbaj prin care oamenii își recunosc propria poveste — nu o cutie în care trebuie să încapă. Multe familii amestecă rolurile, le schimbă între ele sau nu seamănă deloc cu modelul.</p>
+  </section>
+
+  <!-- ============ SISTEMUL ============ -->
+  <section id="sistem">
+    <div class="sec-head">
+      <div class="eyebrow">Sistemul familial</div>
+      <h2>Un mobil suspendat: miști o piesă, se mișcă toate</h2>
+      <p>Familia funcționează ca un sistem în echilibru. Când un membru începe să bea, sistemul nu se prăbușește — se rearanjează în jurul băuturii, ca să rămână în picioare. Fiecare piesă își găsește o poziție care compensează greutatea celorlalte.</p>
+    </div>
+
+    <div class="mobile-frame">
+      <div class="mobile-inner"><svg id="mobile" viewBox="0 0 850 522" role="img" aria-label="Diagramă: un mobil suspendat în care fiecare piesă reprezintă un rol din familie"></svg></div>
+    </div>
+    <p class="caption">Atinge o piesă ca să deschizi rolul respectiv. Echilibrul e real — de asta e atât de greu de schimbat.</p>
+
+    <div class="prose" style="margin-top:32px">
+      <p>Terapeuții de familie numesc asta <strong>homeostazie</strong>: tendința unui sistem de a-și menține starea, chiar și când starea aceea doare. Rolurile sunt mecanismul prin care se menține. Ele nu apar din slăbiciune de caracter, ci din inteligență de supraviețuire: un copil care descoperă că, dacă face o glumă exact când crește tensiunea, tata se oprește din strigat, va face glume toată copilăria. Funcționează.</p>
+      <p>Prețul se plătește mai târziu. Rolul rezolvă problema de azi și, în același timp, devine singura formă pe care persoana o mai știe. Iar la nivel de familie, rolurile fac ca băutura să fie suportabilă — adică amână exact criza care ar putea duce la schimbare.</p>
+    </div>
+  </section>
+
+  <!-- ============ REGULILE ============ -->
+  <section id="reguli">
+    <div class="sec-head">
+      <div class="eyebrow">Regulile nescrise</div>
+      <h2>Trei reguli pe care nimeni nu le rostește și toți le respectă</h2>
+      <p>Psihoterapeuta Claudia Black le-a formulat, ascultând copii din familii în care se bea. Nu sunt predate. Se învață din reacțiile celorlalți.</p>
+    </div>
+    <div class="rules">
+      <div class="rule">
+        <h3>Nu vorbi.</h3>
+        <p>Despre asta nu se discută — nici afară, nici înăuntru, nici între noi. A doua zi dimineață, seara de ieri nu s-a întâmplat. Copilul învață că realitatea pe care o vede nu are voie să fie numită.</p>
+      </div>
+      <div class="rule">
+        <h3>Nu simți.</h3>
+        <p>Frica, furia, rușinea sunt prea mari pentru cât spațiu există. Așa că se amorțesc. Mulți oameni ies din astfel de familii cu un vocabular emoțional de câteva cuvinte: „bine” și „obosit”.</p>
+      </div>
+      <div class="rule">
+        <h3>Nu avea încredere.</h3>
+        <p>Promisiunile se fac și se rup ciclic. Ziua de mâine nu se poate prevedea din ziua de azi. Copilul învață că oamenii apropiați sunt imprevizibili — și duce lecția asta în toate relațiile de mai târziu.</p>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:30px">
+      <p>Aproape tot ce urmează — fiecare rol în parte — este o modalitate diferită de a respecta aceste trei reguli fără să te sufoci.</p>
+    </div>
+  </section>
+
+  <!-- ============ ROLURILE ============ -->
+  <section id="roluri">
+    <div class="sec-head">
+      <div class="eyebrow">Rolurile</div>
+      <h2>Șase poziții în jurul aceleiași mese</h2>
+      <p>Descrierea clasică vine de la Sharon Wegscheider-Cruse, care a lucrat în anii '70–'80 cu familii de persoane dependente. Citește-le ca pe niște portrete, nu ca pe niște categorii: o persoană poate purta două roluri simultan, le poate schimba în timp, iar un rol se poate muta de la un copil la altul.</p>
+    </div>
+    <div class="roles-tools">
+      <button class="btn" id="toggleAll" type="button">Deschide toate</button>
+      <span class="caption" style="font-style:normal">Șase roluri</span>
+    </div>
+    <div class="roles" id="roles"></div>
+    <div class="prose" style="margin-top:32px">
+      <p><strong>O precizare onestă.</strong> Tipologia asta e clinică, nu experimentală: s-a născut din observația terapeutică, iar cercetarea nu confirmă că fiecare familie ar conține exact aceste roluri, în această distribuție. Valoarea ei nu e clasificatoare, ci de recunoaștere — dă un nume unor tipare pe care mulți oameni le trăiesc fără cuvinte. Dacă un rol nu ți se potrivește, nu tu ești în neregulă; harta e mai săracă decât teritoriul.</p>
+    </div>
+  </section>
+
+  <!-- ============ KARPMAN ============ -->
+  <section id="triunghi">
+    <div class="sec-head">
+      <div class="eyebrow">Dinamica</div>
+      <h2>Triunghiul care se învârte</h2>
+      <p>Rolurile nu stau pe loc. Stephen Karpman a descris un carusel în trei poziții, în care aceiași oameni se rotesc de zeci de ori pe săptămână — deseori într-o singură seară.</p>
+    </div>
+    <div class="karp">
+      <svg id="tri" viewBox="0 0 400 330" role="img" aria-label="Triunghiul dramatic: Salvator, Persecutor, Victimă"></svg>
+      <div class="karp-panel" id="karpPanel">
+        <div class="eyebrow" id="kEyebrow">Alege un colț</div>
+        <h3 id="kTitle">Trei poziții, aceiași oameni</h3>
+        <p id="kBody">Soția ascunde sticlele și minte la serviciu pentru el (Salvator). El se enervează și o umilește (Persecutor). Ea plânge, el se prăbușește în vinovăție (Victimă) și ea îl consolează (Salvator din nou). Nimeni nu joacă un singur rol; dinamica se rotește, iar rotația însăși e ceea ce se repetă.</p>
+        <p id="kOut" style="color:var(--muted);font-size:.92rem"></p>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:34px">
+      <p>Ieșirea din triunghi nu se face schimbând colțul, ci ieșind din joc: din Salvator în <em>ajutor real, cu limite</em>; din Persecutor în <em>fermitate fără atac</em>; din Victimă în <em>asumare a ceea ce depinde de tine</em>. E o schimbare care se simte, la început, ca o trădare a familiei — pentru că exact asta e, din punctul de vedere al sistemului.</p>
+    </div>
+  </section>
+
+  <!-- ============ ACOA ============ -->
+  <section id="adulti">
+    <div class="sec-head">
+      <div class="eyebrow">Mai târziu</div>
+      <h2>Când copiii cresc și rolul rămâne</h2>
+      <p>Rolul nu se termină când pleci de acasă. Devine felul în care funcționezi la muncă, în cuplu, cu propriii copii. Janet Woititz a descris tiparele frecvente la adulții crescuți în familii în care se bea — nu ca diagnostic, ci ca listă de recunoaștere.</p>
+    </div>
+    <div class="traits">
+      <div class="trait"><strong>Ghicesc ce e „normal”</strong><span>Nu au avut un model, așa că îl deduc din afară — din filme, din alte familii, din presupuneri.</span></div>
+      <div class="trait"><strong>Hipervigilență</strong><span>Citesc dispoziția unei camere în trei secunde. Un ton schimbat le declanșează alarma înainte să înțeleagă de ce.</span></div>
+      <div class="trait"><strong>Autocritică severă</strong><span>Se judecă fără milă și confundă „am greșit ceva” cu „sunt un om greșit”.</span></div>
+      <div class="trait"><strong>Dificultăți cu intimitatea</strong><span>Apropierea reală e mai înfricoșătoare decât singurătatea. Se retrag exact când o relație devine sigură.</span></div>
+      <div class="trait"><strong>Nevoie de aprobare</strong><span>Valoarea proprie e negociată zilnic, prin ce fac pentru alții.</span></div>
+      <div class="trait"><strong>Loialitate excesivă</strong><span>Rămân în relații și în joburi care le fac rău, pentru că a pleca înseamnă a abandona.</span></div>
+      <div class="trait"><strong>Extreme în seriozitate</strong><span>Ori totul e o catastrofă, ori nimic nu contează. Mijlocul e nefamiliar.</span></div>
+      <div class="trait"><strong>Frică de conflict — sau atracție pentru el</strong><span>Fie evită orice tensiune, fie se simt vii doar în haos, pentru că haosul e limba maternă.</span></div>
+    </div>
+    <div class="prose" style="margin-top:30px">
+      <p>Aceleași experiențe produc și celălalt versant: o empatie neobișnuit de fină, capacitatea de a rămâne calm în criză, responsabilitate reală, umor, un simț ascuțit al nedreptății. Multe dintre calitățile pentru care oamenii aceștia sunt apreciați s-au format în aceleași seri în care se temeau. Ambele sunt adevărate simultan.</p>
+    </div>
+  </section>
+
+  <!-- ============ VINDECARE ============ -->
+  <section id="vindecare">
+    <div class="sec-head">
+      <div class="eyebrow">Drumul spre vindecare</div>
+      <h2>Nu începe cu el. Începe cu tine.</h2>
+      <p>Este cea mai greu de acceptat propoziție din tot subiectul acesta — și cea mai eliberatoare. Recuperarea familiei nu depinde de decizia persoanei care bea. Poate începe azi, indiferent ce face ea.</p>
+    </div>
+
+    <div class="eyebrow" style="margin-bottom:12px">Cele trei „nu”-uri (Al-Anon)</div>
+    <div class="threeC">
+      <div class="c-card"><b>Nu eu am cauzat-o.</b><span>Nici cearta de aseară, nici notele tale, nici ce ai spus la masă. Dependența nu e provocată de comportamentul cuiva din jur.</span></div>
+      <div class="c-card"><b>Nu o pot controla.</b><span>Ani de strategii — sticle vărsate, ultimatumuri, supraveghere — n-au oprit pe nimeni. Controlul e iluzia care consumă viața celui care încearcă.</span></div>
+      <div class="c-card"><b>Nu o pot vindeca.</b><span>Poți iubi un om cât vrei; iubirea nu tratează o dependență. Îi poți însă oferi condițiile în care consecințele devin vizibile.</span></div>
+    </div>
+
+    <div class="steps">
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Rupe prima regulă: vorbește</h4>
+        <p>Cu o persoană sigură — un prieten, un terapeut, un grup, un profesor, dacă ești copil. Secretul e mecanismul care ține tot sistemul închis. Prima propoziție rostită cu voce tare în afara casei schimbă mai mult decât pare.</p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Separă ajutorul de acoperire</h4>
+        <p>A-l duce la doctor e ajutor. A suna la serviciu că e răcit e acoperire. Prima variantă îl apropie de realitate, a doua i-o ascunde. Întrebarea de fiecare dată: <em>ce anume protejez — omul, sau consumul?</em></p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Detașare cu iubire, nu abandon</h4>
+        <p>Poți renunța la responsabilitatea pentru alegerile lui fără să renunți la el. Sună așa: „Te iubesc. Nu mai plătesc datoriile făcute când bei. Când vrei să mergi la un specialist, te duc eu.”</p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Limite pe care le poți susține</h4>
+        <p>O limită nu e o amenințare adresată celuilalt, ci o decizie despre tine: nu ce va face el, ci ce faci tu dacă se întâmplă. O limită anunțată și nerespectată face mai mult rău decât una neanunțată.</p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Copiii au nevoie de un adult sigur</h4>
+        <p>Factorul care face cea mai mare diferență în reziliența unui copil dintr-o astfel de familie este o relație stabilă cu cel puțin un adult de încredere — un părinte, un bunic, un profesor, un antrenor. Dacă ești acel adult pentru cineva, contează mai mult decât crezi.</p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Pregătește-te pentru criza de după oprire</h4>
+        <p>Când persoana chiar se oprește din băut, multe familii intră într-o perioadă mai grea, nu mai ușoară: rolurile nu mai au ce compensa, furia amânată iese la suprafață, iar cel care a ținut totul ani de zile se poate simți brusc inutil. E o etapă previzibilă a recuperării, nu un semn că lucrurile merg prost. Aici terapia de familie ajută cel mai mult.</p>
+      </div></div>
+      <div class="step"><div class="step-dot"></div><div>
+        <h4>Ieșirea din rol, pentru fiecare</h4>
+        <p><strong>Facilitatorul</strong> învață să lase consecințele să existe. <strong>Eroul</strong> învață că are voie să greșească și să ceară. <strong>Țapul ispășitor</strong> descoperă că furia lui era un semnal corect și poate fi spusă în cuvinte. <strong>Copilul pierdut</strong> exersează să ocupe spațiu. <strong>Mascota</strong> află că are voie să nu fie amuzant. <strong>Persoana dependentă</strong> începe abia atunci când nu mai are pe cine să delege consecințele.</p>
+      </div></div>
+    </div>
+
+  <!-- ============ MINNESOTA ============ -->
+  <section id="minnesota" class="mn">
+    <div class="mn-head">
+      <div class="eyebrow">Programul, în detaliu</div>
+      <h3>Modelul Minnesota</h3>
+      <p class="lead">Cel mai răspândit program de tratament al dependenței din lume — și singurul construit de la început în jurul ideii că familia face parte din tratament, nu din decor.</p>
+    </div>
+
+    <div class="prose">
+      <p>În 1949, la Willmar State Hospital și la ferma Hazelden din Minnesota, doi oameni — medicul <strong>Nelson Bradley</strong> și psihologul <strong>Daniel Anderson</strong> — au făcut ceva ce părea atunci absurd: au încetat să trateze alcoolicii ca pe niște oameni slabi de caracter, i-au mutat din secțiile de psihiatrie cronică și au construit în jurul lor o comunitate terapeutică. Ideea centrală era dublă: dependența e o boală de sine stătătoare, care merită tratament propriu; și oamenii dependenți se pot ajuta între ei într-un fel în care niciun profesionist nu poate.</p>
+      <p>Din acea combinație — medicină, psihologie și cei Doisprezece Pași ai Alcoolicilor Anonimi, aduși pentru prima dată într-un cadru clinic structurat — a rezultat ceea ce se numește astăzi <em>modelul Minnesota</em> sau, mai simplu, tratamentul în 12 pași. Cele mai multe centre de reabilitare din lume, inclusiv din România, lucrează într-o variantă a lui.</p>
+    </div>
+
+    <h4 class="mn-h">Convingerile pe care stă tot programul</h4>
+    <p class="mn-sub">Nu sunt reguli de casă. Sunt premisele din care decurge fiecare decizie clinică din interior.</p>
+    <div class="beliefs">
+      <div class="belief"><b>Este o boală primară</b><span>Nu simptomul unei depresii, al unei căsnicii proaste sau al unui caracter slab. Se tratează ea, direct — nu „cauza" ei presupusă.</span></div>
+      <div class="belief"><b>Cronică și progresivă</b><span>Netratată, se agravează. Tratată, se poate opri — dar nu se „vindecă": rămâne o vulnerabilitate care se gestionează toată viața.</span></div>
+      <div class="belief"><b>Bio-psiho-socio-spirituală</b><span>Atinge corpul, psihicul, relațiile și sensul vieții. Un tratament care lucrează doar pe unul dintre planuri lasă celelalte trei să tragă înapoi.</span></div>
+      <div class="belief"><b>Demnitatea persoanei</b><span>Fără umilire, fără pedeapsă, fără moralizare. Rușinea e combustibilul consumului, nu antidotul lui.</span></div>
+      <div class="belief"><b>Cei dependenți se ajută între ei</b><span>Descoperirea fondatoare a modelului. Confruntarea unui coleg care a trăit același lucru trece prin negare acolo unde argumentul unui specialist nu ajunge.</span></div>
+      <div class="belief"><b>Familia intră în tratament</b><span>Nu ca însoțitor și nu ca sursă de informații — ca beneficiar. Familia are propriul program, propriile grupuri și propria recuperare.</span></div>
+    </div>
+
+    <h4 class="mn-h">Traseul, fază cu fază</h4>
+    <p class="mn-sub">Aici numerotarea contează: fazele sunt o secvență reală, iar sărirea uneia — cel mai des a ultimelor două — este motivul cel mai frecvent pentru care un tratament reușit pe hârtie nu ține în viață.</p>
+    <ol class="phases">
+      <li class="phase"><div class="num">1</div><div>
+        <div class="phase-top"><h5>Evaluare și pregătire</h5><span class="dur">1–3 săptămâni</span></div>
+        <p>Evaluare medicală și psihiatrică, istoricul consumului, afecțiuni asociate (depresie, anxietate, traumă, boli hepatice), situația familiei și a locului de muncă. Se decide dacă e nevoie de dezintoxicare și ce nivel de îngrijire e potrivit. Un centru serios nu primește pe nimeni fără această etapă — iar dacă o sare, este primul semnal de alarmă.</p>
+      </div></li>
+      <li class="phase"><div class="num">2</div><div>
+        <div class="phase-top"><h5>Dezintoxicare medicală</h5><span class="dur">3–10 zile</span></div>
+        <p>Sub supraveghere medicală, cu medicație pentru sevraj și monitorizarea funcțiilor vitale. Este important de înțeles: dezintoxicarea <em>nu este</em> tratament. Este condiția de siguranță care face tratamentul posibil. Sevrajul alcoolic sever poate produce convulsii și delirium tremens și poate fi fatal — de aceea nu se face acasă.</p>
+      </div></li>
+      <li class="phase"><div class="num">3</div><div>
+        <div class="phase-top"><h5>Programul intensiv, rezidențial</h5><span class="dur">clasic 28 de zile; în practică 4–12 săptămâni</span></div>
+        <p>Miezul modelului. Zi structurată de dimineața până seara: prelegeri de psihoeducație, grup terapeutic zilnic, consiliere individuală cu un manager de caz, lucru scris pe primii cinci pași, sarcini gospodărești, sport, întâlniri AA. Grupurile sunt mici (8–12 persoane) și stabile, ca oamenii să apuce să se cunoască destul cât să-și spună adevărul.</p>
+      </div></li>
+      <li class="phase"><div class="num">4</div><div>
+        <div class="phase-top"><h5>Programul pentru familie</h5><span class="dur">3–7 zile</span></div>
+        <p>În paralel sau imediat după internare. Familia primește psihoeducație despre boală, își recunoaște rolurile din sistem, are grupul ei separat (fără persoana dependentă în cameră) și câteva sesiuni comune, moderate. Se lucrează limite concrete și un plan pentru ce se întâmplă la întoarcerea acasă.</p>
+      </div></li>
+      <li class="phase"><div class="num">5</div><div>
+        <div class="phase-top"><h5>Post-cura</h5><span class="dur">6–24 de luni</span></div>
+        <p>Ambulator: un grup săptămânal, ședințe individuale periodice, un plan scris de prevenire a recăderii cu semnalele de avertizare proprii fiecărei persoane. Este etapa cel mai des sărită — și cea care decide, statistic, dacă rezultatul ține. Primele 90 de zile după externare sunt intervalul cu cel mai mare risc.</p>
+      </div></li>
+      <li class="phase"><div class="num">6</div><div>
+        <div class="phase-top"><h5>Grupurile, pe termen nelimitat</h5><span class="dur">cât alege fiecare</span></div>
+        <p>AA pentru persoana dependentă, Al-Anon și Alateen pentru familie, un sponsor, o rutină. Modelul Minnesota nu se termină la externare; externarea este momentul în care începe partea lungă. Centrele bune își păstrează legătura cu foștii pacienți ani la rând, prin rețele de absolvenți.</p>
+      </div></li>
+    </ol>
+
+    <h4 class="mn-h">O zi obișnuită înăuntru</h4>
+    <p class="mn-sub">Structura nu e disciplină de dragul disciplinei. Un creier care iese din dependență are nevoie de previzibilitate, iar orarul strâns lasă puțin loc pentru ruminație și pentru negociere cu sine.</p>
+    <div class="day">
+      <div class="t">07:00</div><div class="a"><b>Trezire, reflecție de dimineață</b> — <i>15 minute, în grup: ziua începe cu ceva ales, nu cu ceva impus.</i></div>
+      <div class="t">08:00</div><div class="a"><b>Mic dejun, sarcini gospodărești</b> — <i>responsabilitatea zilnică e parte din tratament, nu o corvoadă administrativă.</i></div>
+      <div class="t">09:30</div><div class="a"><b>Prelegere</b> — <i>creierul în dependență, mecanismul recăderii, emoțiile, familia. Informația înlocuiește rușinea.</i></div>
+      <div class="t">11:00</div><div class="a"><b>Grup terapeutic</b> — <i>8–12 persoane, cu doi terapeuți. Aici se sparge negarea, prin feedback de la oameni care au aceeași poveste.</i></div>
+      <div class="t">13:00</div><div class="a"><b>Prânz și pauză</b></div>
+      <div class="t">14:30</div><div class="a"><b>Lucru scris pe pași</b> — <i>inventarul se face pe hârtie, nu în minte. Ce rămâne în cap se rearanjează singur.</i></div>
+      <div class="t">16:00</div><div class="a"><b>Consiliere individuală sau activitate fizică</b> — <i>plan personalizat, revizuit săptămânal cu managerul de caz.</i></div>
+      <div class="t">17:30</div><div class="a"><b>Grup tematic</b> — <i>traumă, familie, prevenirea recăderii, gestionarea furiei, relații.</i></div>
+      <div class="t">19:00</div><div class="a"><b>Întâlnire AA</b> — <i>în centru sau în comunitate. Legătura care va continua după externare.</i></div>
+      <div class="t">21:00</div><div class="a"><b>Inventar de seară, jurnal</b> — <i>Pasul 10, exersat din prima săptămână.</i></div>
+    </div>
+
+    <h4 class="mn-h">Cei doisprezece pași, unul câte unul</h4>
+    <p class="mn-sub">Pașii nu sunt un cod moral și nu se parcurg ca o listă de bifat. Sunt o secvență psihologică: fiecare devine posibil doar după cel dinainte. Alege un pas — vei găsi textul original, ce cere el de fapt, cum se lucrează concret în program, capcana în care se cade cel mai des și cum arată același pas pentru un membru al familiei, în Al-Anon.</p>
+    <div class="stepper">
+      <div class="st-list" id="stList"></div>
+      <div class="st-panel" id="stPanel" role="region" aria-live="polite"></div>
+    </div>
+
+    <h4 class="mn-h">Săptămâna familiei</h4>
+    <div class="prose">
+      <p>Este partea pe care majoritatea familiilor o consideră opțională și pe care clinicienii o consideră decisivă. Motivul e simplu: dacă persoana dependentă se schimbă și sistemul din jur rămâne identic, sistemul o va trage înapoi în poziția veche — nu din răutate, ci din inerție. Rolurile descrise mai sus nu dispar pentru că cineva s-a oprit din băut.</p>
+      <p>Ce se întâmplă concret în acele zile: psihoeducație despre boală (de ce promisiunile se rup, ce face alcoolul în creier, de ce voința nu e suficientă); recunoașterea rolurilor pe care fiecare le-a preluat; un grup doar pentru familie, fără persoana internată în cameră, în care se poate spune ce nu s-a spus niciodată; câteva sesiuni comune, moderate de un terapeut, în care se rostesc lucruri grele fără ca ședința să se transforme în proces; și, la final, un plan practic — cine ce face dacă apare o recădere, ce limite rămân în picioare, ce nu se mai acoperă.</p>
+      <p>Multe familii descriu săptămâna aceasta ca fiind mai grea decât tot ce a urmat. Este și prima în care, de obicei, cineva le spune că au voie să aibă și ei nevoi.</p>
+    </div>
+
+    <h4 class="mn-h">Ce spun dovezile</h4>
+    <p class="mn-sub">Modelul are un dosar științific mai bun decât reputația lui din unele cercuri academice — și mai slab decât pretind unele centre. Cifrele de mai jos vin din analiza Cochrane din 2020 (Kelly, Humphreys, Ferri), cea mai riguroasă sinteză disponibilă, care a analizat 27 de studii pe aproape 11.000 de participanți.</p>
+    <div class="stats">
+      <div class="stat"><div class="fig">+21%</div><div class="lab">rate mai mari de abstinență continuă la 12 luni pentru programele structurate în 12 pași, față de alte tratamente clinice. Dovezi de certitudine înaltă.</div></div>
+      <div class="stat"><div class="fig">+7…13</div><div class="lab">zile în plus fără consum pe an, la 24–36 de luni de la tratament, față de alte abordări.</div></div>
+      <div class="stat"><div class="fig">3 din 4</div><div class="lab">studii economice au găsit costuri medicale ulterioare semnificativ mai mici pentru pacienții tratați în acest model.</div></div>
+    </div>
+    <div class="prose" style="margin-top:24px">
+      <p>Două precizări care contează. Prima: dovezile susțin <em>componenta în 12 pași</em> și legătura cu grupurile de sprijin — nu formatul de 28 de zile, care nu are bază empirică. A doua: pe restul indicatorilor (intensitatea consumului, problemele asociate), modelul se comportă comparabil cu terapia cognitiv-comportamentală și cu interviul motivațional, nu mai bine. Superioritatea lui e concentrată exact acolo unde e cel mai greu de obținut ceva: abstinența menținută în timp.</p>
+    </div>
+
+    <h4 class="mn-h">Limitele, spuse cinstit</h4>
+    <div class="limits">
+      <div class="limit"><span class="mk">—</span><p><b>Cele 28 de zile nu vin din știință.</b> Durata clasică s-a fixat din motive administrative și de decontare, nu pentru că cercetarea ar fi arătat că patru săptămâni sunt intervalul optim. Un program bun individualizează durata; unul slab o vinde ca pe o formulă.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>Abstinența totală ca unic obiectiv nu se potrivește tuturor.</b> Pentru consumatori problematici fără dependență instalată, abordările de reducere a riscurilor sau obiectivele de consum controlat au dovezi proprii. Modelul Minnesota nu le oferă — și unii oameni renunță la orice ajutor pentru că li s-a cerut din prima tot sau nimic.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>Dimensiunea spirituală e un obstacol real pentru unii.</b> Deși „Puterea superioară" este explicit lăsată la latitudinea fiecăruia, limbajul rămâne un prag. Există alternative laice cu suport empiric — SMART Recovery, terapia cognitiv-comportamentală, interviul motivațional — și ele nu sunt un premiu de consolare.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>Istoric, modelul a respins medicația.</b> Astăzi practica bună combină programul cu tratamentul medicamentos acolo unde e indicat (naltrexonă, acamprosat, disulfiram) și cu tratarea depresiei sau anxietății asociate. Un centru care îți cere să renunți la medicația psihiatrică prescrisă face o greșeală clinică, nu una spirituală.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>Confruntarea dură nu e terapie.</b> Unele centre au moștenit un stil agresiv de „spargere a negării" — umilire în grup, etichetări, presiune. Cercetarea arată că funcționează prost și că poate face rău. Un program bun e ferm și direct, niciodată umilitor.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>„Neputincios" se înțelege greșit constant.</b> Nu înseamnă „nu pot face nimic" și nu justifică pasivitatea. Înseamnă exact atât: strategia controlului asupra substanței a eșuat. Tot ce urmează după Pasul 1 este acțiune susținută, zi de zi.</p></div>
+      <div class="limit"><span class="mk">—</span><p><b>Recăderea nu e eșecul programului.</b> Într-o boală cronică, recăderea este un eveniment previzibil care se planifică dinainte, nu o dovadă că persoana „n-a vrut destul". Un centru care tratează recăderea ca pe o trădare morală nu a înțeles propriul model.</p></div>
+    </div>
+
+    <h4 class="mn-h">Cum recunoști un centru care lucrează serios</h4>
+    <p class="mn-sub">O listă scurtă de întrebări puse înainte de a plăti ceva. Un centru corect răspunde la toate fără ezitare.</p>
+    <div class="checks">
+      <div class="check"><span class="mk">✓</span><span>Este acreditat și are în echipă medic psihiatru, psihologi și consilieri în adicții — cu nume și calificări verificabile.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Face evaluare completă înainte de internare și tratează și afecțiunile asociate, nu doar consumul.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Asigură dezintoxicare medicalizată sau colaborează formal cu o unitate medicală care o face.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Are un program scris pentru familie, nu doar „ore de vizită".</span></div>
+      <div class="check"><span class="mk">✓</span><span>Include post-cură de cel puțin șase luni în ofertă și îți arată în ce constă.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Este transparent în privința costurilor totale, inclusiv a ce nu e inclus.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Nu promite „vindecare", procente de succes spectaculoase sau rezultate garantate.</span></div>
+      <div class="check"><span class="mk">✓</span><span>Nu folosește metode umilitoare și nu îți cere să întrerupi medicația prescrisă de un medic.</span></div>
+    </div>
+  </section>
+  </section>
+
+  <!-- ============ TEST ============ -->
+  <section id="test">
+    <div class="sec-head">
+      <div class="eyebrow">Recunoaștere</div>
+      <h2>În ce rol mă recunosc?</h2>
+      <p>Nu este un test psihologic și nu măsoară nimic. E doar o oglindă: bifează afirmațiile care ți se par familiare și vezi spre ce descriere te trimit.</p>
+    </div>
+    <div class="quiz">
+      <div class="eyebrow">Bifează ce ți se potrivește — sau ți s-a potrivit cândva</div>
+      <div class="qitems" id="qitems"></div>
+      <div class="qactions">
+        <button class="btn" id="qshow" type="button">Vezi ce arată</button>
+        <button class="btn" id="qreset" type="button">Șterge</button>
+        <span class="caption" id="qcount" style="font-style:normal">0 bifate</span>
+      </div>
+      <div id="qresult"></div>
+    </div>
+  </section>
+
+  <!-- ============ RESURSE ============ -->
+  <section id="resurse">
+    <div class="sec-head">
+      <div class="eyebrow">Unde găsești ajutor</div>
+      <h2>Sprijin în România</h2>
+      <p>Grupurile pentru familii sunt gratuite, anonime și nu cer ca persoana care bea să vrea să se schimbe. Verifică datele de contact înainte de a merge — programele și locațiile se schimbă.</p>
+    </div>
+    <div class="res">
+      <div class="res-card">
+        <h3>Al-Anon România</h3>
+        <p>Grupuri pentru familiile și apropiații persoanelor dependente de alcool. Fără taxe, fără înscriere. Întâlniri fizice în București, Iași și Cluj-Napoca, plus un grup online.</p>
+        <div class="meta"><a href="https://apartinatori.anonimi.org.ro/" target="_blank" rel="noopener">apartinatori.anonimi.org.ro</a><br>0755 675 687 · apartinatori@anonimi.org.ro</div>
+      </div>
+      <div class="res-card">
+        <h3>Alateen</h3>
+        <p>Ramura Al-Anon pentru adolescenți care au un părinte sau un frate care bea. Un loc în care regula „nu vorbi” nu se aplică. Se contactează prin Al-Anon.</p>
+        <div class="meta"><a href="https://apartinatori.anonimi.org.ro/" target="_blank" rel="noopener">apartinatori.anonimi.org.ro</a></div>
+      </div>
+      <div class="res-card">
+        <h3>Alcoolicii Anonimi România</h3>
+        <p>Pentru persoana care bea, când e pregătită. Grupuri în majoritatea orașelor mari și întâlniri online.</p>
+        <div class="meta"><a href="https://alcooliciianonimi.ro/" target="_blank" rel="noopener">alcooliciianonimi.ro</a><br>0770 225 522 · help@alcooliciianonimi.ro</div>
+      </div>
+      <div class="res-card">
+        <h3>Psihoterapie</h3>
+        <p>Terapie individuală, de cuplu sau de familie. Caută un psihoterapeut acreditat de Colegiul Psihologilor din România, de preferință cu experiență în adicții sau terapie sistemică de familie.</p>
+        <div class="meta"><a href="https://alegeunpsiholog.ro/" target="_blank" rel="noopener">Registrul Colegiului Psihologilor</a></div>
+      </div>
+      <div class="res-card urgent">
+        <h3>Dacă există violență</h3>
+        <p>Amenințări, lovituri, frică pentru siguranța ta sau a copiilor — nu e o problemă de rol, e o urgență. Linia națională funcționează non-stop și gratuit.</p>
+        <div class="meta"><strong>0800 500 333</strong> — linia ANES pentru victimele violenței domestice<br><strong>112</strong> — urgență imediată</div>
+      </div>
+      <div class="res-card urgent">
+        <h3>Dacă apare sevrajul</h3>
+        <p>Oprirea bruscă a consumului sever de alcool poate produce tremurături puternice, confuzie, halucinații sau convulsii. Sevrajul alcoolic complicat poate fi fatal și se tratează medical, nu acasă.</p>
+        <div class="meta"><strong>112</strong> sau camera de gardă a celui mai apropiat spital</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-mark">Roluri în familia <span>alcoolicului</span></div>
+        <p class="desc">Un ghid despre ce se întâmplă cu oamenii din jurul unei persoane care bea — și despre ce se poate schimba, începând cu ei.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Cuprins</h4>
+        <ul>
+          <li><a href="#sistem">Sistemul familial</a></li>
+          <li><a href="#reguli">Regulile nescrise</a></li>
+          <li><a href="#roluri">Cele șase roluri</a></li>
+          <li><a href="#triunghi">Triunghiul dramatic</a></li>
+          <li><a href="#adulti">Copiii deveniți adulți</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Mai departe</h4>
+        <ul>
+          <li><a href="#vindecare">Drumul spre vindecare</a></li>
+          <li><a href="#minnesota">Modelul Minnesota</a></li>
+          <li><a href="#minnesota">Cei doisprezece pași</a></li>
+          <li><a href="#test">În ce rol mă recunosc</a></li>
+          <li><a href="#resurse">Unde găsești ajutor</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Ajutor imediat</h4>
+        <ul>
+          <li class="tel"><strong>112</strong> — urgență</li>
+          <li class="tel"><strong>0800 500 333</strong> — violență domestică</li>
+          <li class="tel"><a href="https://apartinatori.anonimi.org.ro/" target="_blank" rel="noopener">Al-Anon România</a> — 0755 675 687</li>
+          <li class="tel"><a href="https://alcooliciianonimi.ro/" target="_blank" rel="noopener">Alcoolicii Anonimi</a> — 0770 225 522</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p><strong>Despre conținut.</strong> Pagina sintetizează modele clinice consacrate: rolurile familiale descrise de Sharon Wegscheider-Cruse, regulile nescrise formulate de Claudia Black, triunghiul dramatic al lui Stephen Karpman, teoria sistemelor familiale a lui Murray Bowen, observațiile lui Janet Woititz despre copiii adulți și modelul Minnesota dezvoltat de Nelson Bradley și Daniel Anderson. Datele despre eficacitate provin din analiza Cochrane 2020 (Kelly, Humphreys &amp; Ferri). Sunt cadre descriptive și dovezi la nivel de grup — nu instrumente de diagnostic și nu predicții despre un caz anume.</p>
+      <p><strong>Nu înlocuiește ajutorul specializat.</strong> Dacă te regăsești în ce ai citit, cel mai util pas următor este o discuție cu un psihoterapeut sau participarea la un grup de sprijin. Ambele funcționează, inclusiv atunci când persoana care bea nu vrea încă nimic. În caz de violență sau de sevraj cu convulsii, sunați la 112.</p>
+      <div class="foot-meta">
+        <span>Actualizat: august 2026</span>
+        <span>Datele de contact ale organizațiilor se pot schimba — verificați-le înainte de a merge.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" type="button" aria-label="Înapoi sus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+/* ================= date: rolurile ================= */
+const ROLES = [
+  {
+    id: "dependentul", key: "dep", color: "var(--r-dep)",
+    name: "Persoana care bea", who: "centrul sistemului",
+    line: "Nu e răul din poveste. E omul în jurul căruia s-a rearanjat totul.",
+    quote: "„Pot să mă opresc oricând. Doar că nu acum.”",
+    masca: "Controlul. Minimalizarea. „Beau ca toată lumea.” Furie când cineva aduce vorba — pentru că subiectul atinge exact rușinea pe care băutura o amortizează.",
+    inauntru: "Rușine profundă, vinovăție și frică. Dependența nu e o alegere repetată zilnic, ci o boală în care creierul reorganizează prioritățile; asta nu anulează responsabilitatea, dar explică de ce promisiunile sincere se rup.",
+    sistem: "Ceilalți preiau consecințele: datoriile, minciunile la serviciu, explicațiile către copii. Cu cât sistemul absoarbe mai bine, cu atât realitatea consumului rămâne invizibilă pentru cel care bea.",
+    cost: ["Pierderea sănătății, a relațiilor, uneori a locului de muncă", "Izolare crescândă și autoblamare", "Recăderi trăite ca dovadă de eșec personal, nu ca etapă a bolii"],
+    ajuta: "Consecințe lăsate să existe, o ofertă concretă de ajutor și absența umilirii. Confruntarea funcționează când e fermă și lipsită de dispreț.",
+    q: ["Beau ca să fac față — și mi-am promis de mai multe ori că mă opresc.", "Îmi ascund de ceilalți cât beau, sau mă enervez când cineva aduce vorba."]
+  },
+  {
+    id: "facilitatorul", key: "fac", color: "var(--r-fac)",
+    name: "Facilitatorul", who: "de obicei partenerul",
+    line: "Cel care ține totul în picioare — și, fără să vrea, ține și băutura.",
+    quote: "„Dacă nu mă ocup eu, se prăbușește tot.”",
+    masca: "Persoana responsabilă, calmă, care rezolvă. Sună la serviciu că e răcit. Plătește datoriile. Aruncă sticlele. Are explicații pregătite pentru toată lumea.",
+    inauntru: "Epuizare, frică permanentă și o furie pe care nu și-o permite. Sub tot efortul stă o convingere: <em>dacă fac exact ce trebuie, se va opri.</em> Este iluzia controlului, iar prăbușirea ei e prima etapă reală de recuperare.",
+    sistem: "Absoarbe fiecare consecință înainte ca ea să ajungă la persoana care bea. Cu cele mai bune intenții din lume, îl protejează exact de lucrul care l-ar putea trezi.",
+    cost: ["Identitatea se topește în rol: „cine sunt eu, dacă nu cel care rezolvă?”", "Simptome de epuizare, anxietate, izolare socială", "Copiii rămân fără un părinte disponibil emoțional — e ocupat cu celălalt"],
+    ajuta: "Al-Anon, terapie individuală, și distincția zilnică între a ajuta și a acoperi. Detașarea cu iubire nu e răceală; e refuzul de a mai duce în spate o greutate care nu-i aparține.",
+    q: ["Am mințit sau am inventat scuze ca ceilalți să nu afle ce se întâmplă acasă.", "Simt că, dacă nu mă ocup eu de tot, totul se prăbușește."]
+  },
+  {
+    id: "eroul", key: "ero", color: "var(--r-ero)",
+    name: "Eroul familiei", who: "adesea copilul cel mare",
+    line: "Dovada vie că familia asta e totuși în regulă.",
+    quote: "„Dacă sunt destul de bun, poate se îndreaptă lucrurile.”",
+    masca: "Note mari, responsabilități peste vârstă, competență. Face cumpărături la doisprezece ani, își culcă frații, e lăudat de toată lumea drept „copilul matur”.",
+    inauntru: "Nu e niciodată destul. Fiecare reușită liniștește pentru o zi, apoi ștacheta urcă. Sub competență: singurătate și convingerea că e iubit pentru ce face, nu pentru cine e. Este <em>parentificare</em> — un copil pus să facă munca unui adult.",
+    sistem: "Oferă familiei o poveste prezentabilă în exterior și o sursă de mândrie care contrabalansează rușinea. Cât timp există un copil-model, criza pare mai mică decât e.",
+    cost: ["Perfecționism și workaholism la vârsta adultă", "Incapacitatea de a cere ajutor, de a delega, de a se opri", "Epuizare profesională; anxietate mascată de performanță"],
+    ajuta: "Experiența că poate greși și rămâne iubit. Terapia lucrează aici cu dreptul de a fi obosit, de a spune nu și de a exista fără să producă nimic.",
+    q: ["Am simțit că trebuie să fiu impecabil ca familia mea să arate bine.", "Îmi vine foarte greu să cer ajutor, chiar când sunt epuizat."]
+  },
+  {
+    id: "tapul", key: "tap", color: "var(--r-tap)",
+    name: "Țapul ispășitor", who: "adesea al doilea copil",
+    line: "Cel etichetat drept problema — pentru ca adevărata problemă să nu fie numită.",
+    quote: "„Oricum totul e din cauza mea, nu?”",
+    masca: "Conflicte, note proaste, absențe, uneori consum propriu de la vârste mici. Este copilul despre care se vorbește la ședințe cu părinții și acasă, la nesfârșit.",
+    inauntru: "Adesea cel mai sincer membru al familiei. Simte cel mai direct ce nu e în regulă și, neavând cuvinte, o spune prin comportament. Furia lui e o reacție corectă la o situație greșită, exprimată în singura limbă disponibilă.",
+    sistem: "Oferă familiei o explicație alternativă pentru tensiune și un loc unde își poate descărca furia. Cât timp „el e problema”, băutura nu trebuie discutată.",
+    cost: ["Risc crescut de dependențe proprii și comportamente de risc", "Relații conflictuale, autosabotaj, abandon școlar", "Convingerea interiorizată că e defect"],
+    ajuta: "Un adult care spune limpede: <em>nu tu ești problema acestei familii.</em> Odată tradusă în cuvinte, furia lui devine una dintre cele mai puternice resurse — onestitate, curaj, un simț acut al nedreptății.",
+    q: ["În familia mea eu eram „problema”, deși simțeam că altceva era problema.", "Când mi-e greu, mai degrabă intru în conflict decât să spun că sufăr."]
+  },
+  {
+    id: "copilul-pierdut", key: "pie", color: "var(--r-pie)",
+    name: "Copilul pierdut", who: "copilul „cuminte”",
+    line: "Rezolvă problema făcându-se mic. Nimeni nu observă că a dispărut.",
+    quote: "„E în regulă, nu am nevoie de nimic.”",
+    masca: "Tăcere, cameră proprie, cărți, ecrane, animale. Nu cere, nu deranjează, nu creează probleme. Este descris drept „copilul care n-a dat niciodată bătăi de cap”.",
+    inauntru: "Singurătate și convingerea că nu contează îndeajuns cât să fie căutat. A învățat că invizibilitatea e cea mai sigură strategie într-o casă imprevizibilă — și că nevoile lui sunt un lux pe care familia nu și-l permite.",
+    sistem: "Reduce încărcătura sistemului dispărând din el. E singurul rol pentru care familia nu plătește nimic pe termen scurt, motiv pentru care e și cel mai ușor de ratat.",
+    cost: ["Dificultăți de intimitate și de a-și identifica propriile dorințe", "Decizii amânate; o viață trăită în retragere", "Depresie și izolare la vârsta adultă"],
+    ajuta: "Să fie observat fără să trebuiască să ceară. Terapia exersează aici lucruri elementare și grele: să spună ce vrea, să ocupe spațiu, să fie deranjant fără să fie abandonat.",
+    q: ["Am învățat că e mai sigur să nu fiu observat.", "Mi-e greu să spun ce simt sau ce am nevoie, chiar cu oameni apropiați."]
+  },
+  {
+    id: "mascota", key: "mas", color: "var(--r-mas)",
+    name: "Mascota", who: "adesea mezinul",
+    line: "Supapa casei. Face gluma exact în secunda în care tensiunea urcă.",
+    quote: "„Hai, că nu e chiar așa de grav.”",
+    masca: "Umor, drăgălășenie, neastâmpăr. Dezamorsează conflictele cu o replică. Toată lumea îl place; nimeni nu-l întreabă cum e.",
+    inauntru: "Hipervigilență și anxietate ridicată — ca să simți momentul exact al glumei, trebuie să monitorizezi camera în permanență. Sub veselie stă frica, iar sub frică, senzația că nu e luat în serios de nimeni.",
+    sistem: "Îi dă familiei aer. După o glumă bună, seara devine suportabilă și confruntarea se amână încă o dată.",
+    cost: ["Dificultate de a fi serios, vulnerabil sau trist în fața altora", "Anxietate, uneori atacuri de panică apărute „din senin”", "Relații în care rămâne „cel amuzant” și nu e consultat la lucrurile importante"],
+    ajuta: "Spații în care are voie să nu fie amuzant și oameni care rămân după ce gluma se termină. Umorul nu trebuie pierdut — doar eliberat din sarcina de a proteja pe toată lumea.",
+    q: ["Fac glume exact atunci când tensiunea crește.", "Am impresia că oamenii mă plac, dar nu mă iau în serios."]
+  }
+];
+
+/* ================= rolurile: acordeon ================= */
+const rolesEl = document.getElementById("roles");
+rolesEl.innerHTML = ROLES.map(r => `
+  <details class="role" id="${r.id}" style="--rc:${r.color}">
+    <summary>
+      <span class="rname">${r.name}</span>
+      <span class="rwho">${r.who}</span>
+      <span class="rline">${r.line}</span>
+    </summary>
+    <div class="rbody">
+      <blockquote class="rquote">${r.quote}</blockquote>
+      <div class="rblock"><h4>Ce se vede</h4><p>${r.masca}</p></div>
+      <div class="rblock"><h4>Ce e dedesubt</h4><p>${r.inauntru}</p></div>
+      <div class="rblock"><h4>La ce folosește familiei</h4><p>${r.sistem}</p></div>
+      <div class="rblock"><h4>Cât costă</h4><ul>${r.cost.map(c => `<li>${c}</li>`).join("")}</ul></div>
+      <div class="rblock" style="grid-column:1/-1"><h4>Ce ajută</h4><p>${r.ajuta}</p></div>
+    </div>
+  </details>`).join("");
+
+const toggleAll = document.getElementById("toggleAll");
+toggleAll.addEventListener("click", () => {
+  const items = [...rolesEl.querySelectorAll("details")];
+  const open = items.every(d => d.open);
+  items.forEach(d => d.open = !open);
+  toggleAll.textContent = open ? "Deschide toate" : "Închide toate";
+});
+
+function openRole(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.open = true;
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+  el.classList.remove("flash");
+  void el.offsetWidth;
+  el.classList.add("flash");
+}
+
+/* ================= mobilul suspendat ================= */
+(function buildMobile() {
+  const svg = document.getElementById("mobile");
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+  const nodes = [
+    { role: ROLES[0], cx: 700, cy: 200, r: 52, from: 92,  sub: "în jurul căruia se aranjează tot" },
+    { role: ROLES[1], cx: 108, cy: 254, r: 46, from: 150, sub: "duce greutatea" },
+    { role: ROLES[2], cx: 186, cy: 392, r: 38, from: 300, sub: "performează" },
+    { role: ROLES[3], cx: 320, cy: 424, r: 38, from: 300, sub: "atrage focul" },
+    { role: ROLES[4], cx: 452, cy: 388, r: 38, from: 300, sub: "se face mic" },
+    { role: ROLES[5], cx: 578, cy: 418, r: 38, from: 300, sub: "dezamorsează" }
+  ];
+
+  const g1 = el("g", { class: "sway-a", style: "transform-box:view-box;transform-origin:440px 18px" });
+  g1.appendChild(el("circle", { class: "anchor", cx: 440, cy: 18, r: 4 }));
+  g1.appendChild(el("line", { class: "thread", x1: 440, y1: 18, x2: 440, y2: 92 }));
+  g1.appendChild(el("line", { class: "bar", x1: 230, y1: 92, x2: 700, y2: 92 }));
+
+  const g2 = el("g", { class: "sway-b", style: "transform-box:view-box;transform-origin:230px 92px" });
+  g2.appendChild(el("line", { class: "thread", x1: 230, y1: 92, x2: 230, y2: 150 }));
+  g2.appendChild(el("line", { class: "bar", x1: 108, y1: 150, x2: 380, y2: 150 }));
+
+  const g3 = el("g", { class: "sway-c", style: "transform-box:view-box;transform-origin:380px 150px" });
+  g3.appendChild(el("line", { class: "thread", x1: 380, y1: 150, x2: 380, y2: 300 }));
+  g3.appendChild(el("line", { class: "bar", x1: 186, y1: 300, x2: 578, y2: 300 }));
+
+  nodes.forEach(n => {
+    const host = n.from === 92 ? g1 : (n.from === 150 ? g2 : g3);
+    const g = el("g", { class: "node", tabindex: "0", role: "button", "aria-label": n.role.name });
+    g.appendChild(el("line", { class: "thread", x1: n.cx, y1: n.from, x2: n.cx, y2: n.cy - n.r }));
+    g.appendChild(el("circle", { class: "halo", cx: n.cx, cy: n.cy, r: n.r + 8, style: "stroke:" + n.role.color }));
+    g.appendChild(el("circle", { class: "disc", cx: n.cx, cy: n.cy, r: n.r, style: "fill:" + n.role.color + ";opacity:.88" }));
+    g.appendChild(el("circle", { cx: n.cx, cy: n.cy, r: n.r - 9, style: "fill:none;stroke:var(--surface);stroke-opacity:.32;stroke-width:1.2" }));
+    const t = el("text", { class: "lbl", x: n.cx, y: n.cy + n.r + 22 });
+    t.textContent = n.role.name;
+    const s = el("text", { class: "sub", x: n.cx, y: n.cy + n.r + 39 });
+    s.textContent = n.sub;
+    g.appendChild(t); g.appendChild(s);
+    const go = () => openRole(n.role.id);
+    g.addEventListener("click", go);
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    host.appendChild(g);
+  });
+
+  g2.appendChild(g3);
+  g1.appendChild(g2);
+  svg.appendChild(g1);
+})();
+
+/* ================= triunghiul dramatic ================= */
+(function buildTriangle() {
+  const svg = document.getElementById("tri");
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+  const K = [
+    { id: "salv", x: 200, y: 58, label: "Salvator",
+      title: "Salvatorul", eyebrow: "„Lasă că rezolv eu”",
+      body: "Ajută necerut, preia responsabilități care nu-i aparțin și își construiește valoarea din a fi indispensabil. Salvarea repetată îl ține pe celălalt în poziția de neputincios — de aceea nu funcționează niciodată.",
+      out: "Ieșire: ajutor oferit doar când e cerut, limitat la ce poate susține fără resentiment."
+    },
+    { id: "pers", x: 336, y: 268, label: "Persecutor",
+      title: "Persecutorul", eyebrow: "„Din cauza ta suntem aici”",
+      body: "Critică, învinovățește, controlează. De obicei e un Salvator epuizat, la capătul răbdării: cu cât ai salvat mai mult, cu atât ajungi mai repede aici. Furia e reală și explicabilă; forma pe care o ia nu ajută.",
+      out: "Ieșire: fermitate fără dispreț — spui limita, nu îl demolezi pe om."
+    },
+    { id: "vict", x: 64, y: 268, label: "Victimă",
+      title: "Victima", eyebrow: "„Nu pot să fac nimic”",
+      body: "Se simte neputincioasă, nedreptățită, copleșită. Poziția atrage salvatori și, în același timp, cedează controlul asupra propriei vieți. Oricine din familie poate ajunge aici, inclusiv persoana care bea.",
+      out: "Ieșire: identificarea a exact un lucru care depinde de tine — și făcutul lui."
+    }
+  ];
+
+  const path = el("path", { class: "edge", d: "M200 58 L336 268 L64 268 Z" });
+  svg.appendChild(path);
+  svg.appendChild(el("path", { class: "spin", d: "M200 180 m-46 0 a46 46 0 1 0 92 0 a46 46 0 1 0 -92 0" }));
+  svg.appendChild(el("path", { class: "spin-head", d: "M239 171 L253 171 L246 189 Z" }));
+
+  const panel = { e: document.getElementById("kEyebrow"), t: document.getElementById("kTitle"), b: document.getElementById("kBody"), o: document.getElementById("kOut") };
+
+  K.forEach(k => {
+    const g = el("g", { class: "knode", tabindex: "0", role: "button", "aria-label": k.label });
+    g.appendChild(el("circle", { cx: k.x, cy: k.y, r: 52 }));
+    const t = el("text", { x: k.x, y: k.y + 5 });
+    t.textContent = k.label;
+    g.appendChild(t);
+    const pick = () => {
+      svg.querySelectorAll(".knode").forEach(n => n.classList.remove("on"));
+      g.classList.add("on");
+      panel.e.textContent = k.eyebrow;
+      panel.t.textContent = k.title;
+      panel.b.innerHTML = k.body;
+      panel.o.textContent = k.out;
+    };
+    g.addEventListener("click", pick);
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    svg.appendChild(g);
+  });
+})();
+
+/* ================= chestionar de recunoaștere ================= */
+(function buildQuiz() {
+  const items = [];
+  ROLES.forEach(r => r.q.forEach(text => items.push({ key: r.key, role: r, text })));
+  // amestecă determinist, ca rolurile să nu apară grupate
+  const order = [1, 3, 5, 7, 9, 11, 0, 2, 4, 6, 8, 10];
+  const shuffled = order.map(i => items[i]);
+
+  const box = document.getElementById("qitems");
+  box.innerHTML = shuffled.map((it, i) =>
+    `<label class="qitem" for="q${i}"><input type="checkbox" id="q${i}" data-key="${it.key}"><span>${it.text}</span></label>`
+  ).join("");
+
+  const countEl = document.getElementById("qcount");
+  const resEl = document.getElementById("qresult");
+
+  const boxes = () => [...box.querySelectorAll("input")];
+  const refresh = () => {
+    boxes().forEach(b => b.closest(".qitem").classList.toggle("picked", b.checked));
+    const n = boxes().filter(b => b.checked).length;
+    countEl.textContent = n === 1 ? "1 bifată" : n + " bifate";
+  };
+  box.addEventListener("change", refresh);
+
+  document.getElementById("qreset").addEventListener("click", () => {
+    boxes().forEach(b => b.checked = false);
+    resEl.classList.remove("show");
+    resEl.innerHTML = "";
+    refresh();
+  });
+
+  document.getElementById("qshow").addEventListener("click", () => {
+    const picked = boxes().filter(b => b.checked);
+    resEl.classList.add("show");
+    if (!picked.length) {
+      resEl.innerHTML = `<p style="color:var(--muted);font-size:.95rem">Nu ai bifat nimic încă. Dacă nicio afirmație nu ți se potrivește, e un răspuns la fel de bun — nu toate familiile funcționează după modelul acesta.</p>`;
+      return;
+    }
+    const tally = {};
+    picked.forEach(b => tally[b.dataset.key] = (tally[b.dataset.key] || 0) + 1);
+    const max = Math.max(...Object.values(tally));
+    const hits = ROLES.filter(r => tally[r.key] === max);
+
+    let html = `<p style="color:var(--muted);font-size:.95rem">Din ce ai bifat, descrierile care ți-ar putea vorbi cel mai mult sunt:</p>`;
+    html += hits.map(r => `
+      <div class="qhit" style="--rc:${r.color}">
+        <b>${r.name}</b>
+        <span>${r.line} <a href="#${r.id}" data-open="${r.id}">Citește descrierea →</a></span>
+      </div>`).join("");
+    if (hits.length > 1) {
+      html += `<p style="color:var(--faint);font-size:.9rem;font-style:italic">Mai multe roluri deodată e ceva obișnuit, nu o contradicție — oamenii comută între ele în funcție de perioadă și de cine altcineva e în cameră.</p>`;
+    }
+    if (tally.dep) {
+      html += `<p style="color:var(--ink-soft);font-size:.95rem;border-left:2px solid var(--accent);padding-left:16px">Ai bifat o afirmație despre propriul consum. Merită luată în serios, cu blândețe: o discuție cu medicul de familie sau cu un specialist în adicții e un pas mic și foarte util. <a href="#resurse" style="color:var(--accent-ink)">Vezi resursele →</a></p>`;
+    }
+    html += `<p style="color:var(--faint);font-size:.86rem">Rezultatul nu e un diagnostic și nu spune cine ești. Spune doar unde ai învățat, cândva, să stai ca să fie mai puțin greu.</p>`;
+    resEl.innerHTML = html;
+    resEl.querySelectorAll("[data-open]").forEach(a =>
+      a.addEventListener("click", e => { e.preventDefault(); openRole(a.dataset.open); })
+    );
+    resEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+
+  refresh();
+})();
+
+/* ================= cei 12 pași ================= */
+const STEP_GROUPS = [
+  { label: "Pașii 1–3 · Acceptarea", from: 1, to: 3 },
+  { label: "Pașii 4–7 · Inventarul", from: 4, to: 7 },
+  { label: "Pașii 8–9 · Reparațiile", from: 8, to: 9 },
+  { label: "Pașii 10–12 · Practica zilnică", from: 10, to: 12 }
+];
+
+const STEPS = [
+  {
+    n: 1, phase: "Acceptarea",
+    text: "Am admis că suntem neputincioși în fața alcoolului — că nu ne mai puteam conduce viața.",
+    cere: "Nu resemnare, ci sfârșitul unei lupte pierdute. Pasul cere recunoașterea unui fapt verificabil: de fiecare dată când am încercat să controlez consumul, am pierdut. Atenție la formulare — „neputincios în fața alcoolului” nu înseamnă „neputincios în viață”. Înseamnă că o strategie anume, cea a controlului prin voință, a eșuat de destule ori încât să nu mai merite repetată.",
+    lucru: "Se scrie un istoric concret al consumului: de câte ori ai promis că te oprești, ce s-a întâmplat de fiecare dată, ce ai pierdut, ce ai făcut și nu recunoști nici azi. Lista se citește cu voce tare în grup. Concretul rupe negarea acolo unde argumentele nu ajung — pentru că negarea nu e minciună, e o formă de anestezie, iar anestezia cedează în fața detaliilor.",
+    capcana: "Confundarea admiterii cu autoflagelarea. Pasul 1 nu e un rechizitoriu și nu cere să te declari un om rău. Cere doar să constați ce s-a întâmplat. Cealaltă capcană, la fel de frecventă: admiterea făcută „ca să scap de discuție”, fără nicio schimbare în ce urmează.",
+    familie: "Același pas, alt obiect: „suntem neputincioși în fața alcoolismului celuilalt”. Este renunțarea la iluzia că iubirea, controlul, sacrificiul, ultimatumurile sau supravegherea îl pot opri. Pentru mulți membri de familie, acesta este cel mai greu pas din toate douăsprezece — pentru că ani întregi au fost construiți exact pe convingerea opusă."
+  },
+  {
+    n: 2, phase: "Acceptarea",
+    text: "Am ajuns să credem că o Putere superioară nouă înșine ne poate reda sănătatea mintală.",
+    cere: "După ce se prăbușește încrederea în propriul control, e nevoie de o sursă de speranță din afară. „Putere superioară” este definită de fiecare, iar programul nu impune un conținut religios: pentru unii e Dumnezeu, pentru alții grupul însuși, procesul terapeutic, natura, conștiința sau simpla constatare că alții au reușit. „Sănătate mintală” trimite la ceva foarte concret: a repeta același comportament așteptând un rezultat diferit nu este raționament sănătos.",
+    lucru: "Formularea „am ajuns să credem” descrie un proces, nu un moment. Mecanismul cel mai frecvent nu e teologic, ci social: vezi în cameră oameni cu povești identice cu a ta care s-au oprit și rezistă. Dovada vine din camera aceea. Se lucrează prin participare, prin ascultare și, adesea, prin a rămâne sceptic și a veni totuși.",
+    capcana: "Blocajul pe cuvântul „Dumnezeu”. Aici abandonează mulți oameni, inclusiv oameni care ar fi avut de câștigat. Formularea de lucru care deblochează cel mai des: „ceva mai mare decât voința mea”. Dacă nici asta nu merge, există programe laice echivalente — și nu sunt o variantă de rangul doi.",
+    familie: "Începe să creadă că viața lui poate deveni suportabilă chiar dacă celălalt nu se schimbă. Este momentul în care speranța se desprinde de comportamentul altcuiva — și, odată desprinsă, nu mai poate fi confiscată."
+  },
+  {
+    n: 3, phase: "Acceptarea",
+    text: "Am hotărât să ne lăsăm voința și viața în grija lui Dumnezeu, așa cum Îl înțelegem noi.",
+    cere: "O decizie: aceea de a nu mai conduce singur, prin forță. Tradus psihologic, este renunțarea la hipercontrol și acceptarea ghidajului — al sponsorului, al terapeutului, al programului. Pentru un om care ani de zile a crezut că se descurcă singur, e cea mai contraintuitivă mișcare din tot parcursul.",
+    lucru: "E primul pas care conține o decizie, nu doar o constatare. Se discută cu sponsorul sau cu consilierul; multe centre folosesc un exercițiu scris — o „scrisoare de predare” în care enumeri exact ce anume încetezi să mai controlezi. Se recitește când apare nevoia de a relua frâiele.",
+    capcana: "Pasivitatea deghizată în spiritualitate. „Mă las în grija lui Dumnezeu” nu înseamnă „nu mai fac nimic și aștept”. Pașii 4–12 sunt, fără excepție, acțiune: scriere, conversații dificile, reparații, obiceiuri zilnice. Predarea privește controlul, nu efortul.",
+    familie: "Renunțarea la rolul de manager al vieții altcuiva. Concret: încetezi să programezi, să verifici, să anticipezi, să repari. Nu pentru că nu-ți pasă, ci pentru că poziția aceea te consumă pe tine și îl menține pe el în neputință."
+  },
+  {
+    n: 4, phase: "Inventarul",
+    text: "Am făcut un inventar moral profund și neînfricat al propriei persoane.",
+    cere: "Prima muncă grea a programului. Nu o listă de păcate, ci o hartă a tiparelor: resentimentele purtate, temerile care conduc din umbră, comportamentele din relații care au făcut rău, prejudiciile concrete aduse altora — și, în fiecare situație, care a fost partea mea.",
+    lucru: "Formatul clasic e un tabel cu patru coloane: pe cine sau ce resimt · ce anume s-a întâmplat · ce parte din mine a fost atinsă (siguranță, stimă de sine, relații, bani, ambiție) · care este partea mea în asta. Se scrie zile, uneori săptămâni. Coloana a patra e cea care schimbă ceva; primele trei sunt doar pregătirea ei.",
+    capcana: "Două, simetrice. Prima: autoacuzarea totală, care se simte ca onestitate și funcționează ca fugă — un om care se declară gunoi nu mai are nimic de examinat. A doua: inventarul celorlalți, adică un dosar de nedreptăți suferite. Ambele produc pagini scrise și zero mișcare.",
+    familie: "Același inventar, cu aceleași coloane. Include resentimentele adunate în ani și, mai incomod, comportamentele proprii: controlul, manipularea prin vinovăție, sacrificiul folosit ca monedă, retragerea afectivă, minciunile spuse „pentru binele copiilor”."
+  },
+  {
+    n: 5, phase: "Inventarul",
+    text: "Am recunoscut în fața lui Dumnezeu, a noastră înșine și a unei alte ființe umane natura exactă a greșelilor noastre.",
+    cere: "Rostirea cu voce tare, în fața unui om care ascultă. Aici se rupe cel mai puternic prima regulă a familiei alcoolice — „nu vorbi”. Efectul e bine documentat clinic: rușinea supraviețuiește în secret și se micșorează când e spusă și nu urmată de respingere. Nu conținutul te eliberează, ci experiența de a fi rămas acceptat după ce l-ai spus.",
+    lucru: "Câteva ore, într-o singură ședință, cu sponsorul, un consilier sau un preot. Se citește inventarul, integral. În programele rezidențiale, Pasul 5 e adesea punctul culminant al șederii, iar oamenii îl descriu ca pe prima noapte în care au dormit bine de ani de zile.",
+    capcana: "Ascultătorul nepotrivit sau varianta editată. Un Pas 5 din care ai scos exact ce doare mai tare lasă înăuntru fix ceea ce avea nevoie să iasă. Regula practică: lucrul pe care te gândești să nu-l spui este motivul pentru care faci pasul acesta.",
+    familie: "La fel de valabil, cuvânt cu cuvânt. Membrii familiei duc secrete proprii de zeci de ani — lucruri făcute, lucruri nefăcute, momente în care au vrut ca celălalt să nu se mai întoarcă acasă. Spuse o dată, cu voce tare, ele încetează să mai fie dovezi împotriva propriei persoane."
+  },
+  {
+    n: 6, phase: "Inventarul",
+    text: "Am devenit pe deplin dispuși ca Dumnezeu să ne elibereze de toate aceste defecte de caracter.",
+    cere: "Disponibilitate, nu performanță. După ce ți-ai văzut tiparele, apare întrebarea reală: sunt gata să renunț la ele? Nu e retorică. Multe dintre aceste „defecte” au fost, la vremea lor, soluții: controlul a ținut casa în picioare, sarcasmul a ținut oamenii la distanță, izolarea a ferit de umilință. A renunța la ele înseamnă a rămâne o vreme fără apărare.",
+    lucru: "Se ia lista de tipare din Pasul 4 și se notează, sincer, în dreptul fiecăruia, cât de dispus ești să-l lași. Răspunsul „încă nu” este acceptat și este informație utilă — arată exact unde se va da lupta. Se revine periodic la listă.",
+    capcana: "Graba. Pașii 6 și 7 par „doar spirituali” și se sar cel mai des, mai ales de oameni pragmatici. În practică ei sunt filtrul care decide dacă schimbarea ține sau dacă, peste un an, aceleași tipare revin sub alt nume.",
+    familie: "Aceleași mecanisme, alt conținut. Nevoia de a fi indispensabil este foarte greu de predat, pentru că a fost multă vreme singura sursă de valoare. Întrebarea de lucru: cine aș fi eu dacă nimeni n-ar mai avea nevoie să fiu salvat de mine?"
+  },
+  {
+    n: 7, phase: "Inventarul",
+    text: "I-am cerut cu umilință să ne elibereze de slăbiciunile noastre.",
+    cere: "Umilință în sensul exact al cuvântului — măsura corectă a propriei persoane, nici mai mare, nici mai mică. Cererea de ajutor ia locul voinței ca instrument principal. Pentru cineva care a funcționat ani de zile pe „mă descurc singur”, e o schimbare de tehnologie internă, nu o formalitate.",
+    lucru: "O formulare personală, repetată zilnic — și, foarte concret, comportamentul opus tiparului. Dacă tiparul e controlul, exersezi să delegi și să suporți felul în care altcineva face lucrurile. Dacă e izolarea, dai un telefon când ți-e cel mai puțin natural. Cererea deschide; acțiunea consolidează.",
+    capcana: "Așteptarea. Mulți rămân blocați crezând că schimbarea trebuie să vină de la sine, ca o iluminare. Nu vine. Pasul 7 se măsoară în alegeri mici, făcute contra tiparului, repetate destul cât să devină posibile.",
+    familie: "Identic. Cu o precizare frecvent necesară: a cere ajutor nu e o dovadă de slăbiciune într-un sistem în care tu ai fost, ani de zile, singurul care nu avea voie să aibă nevoie de nimic."
+  },
+  {
+    n: 8, phase: "Reparațiile",
+    text: "Am făcut o listă cu toate persoanele cărora le-am făcut rău și am devenit dispuși să reparăm.",
+    cere: "Două lucruri separate, adesea confundate: lista și disponibilitatea. Lista e un exercițiu de onestitate și se poate face într-o după-amiază. Disponibilitatea e un proces emoțional și poate dura luni. Pasul cere ambele, în ordinea asta.",
+    lucru: "Se scriu numele, ce anume s-a întâmplat în fiecare caz și cum ar arăta o reparație realistă. Se include propria persoană pe listă — omisiunea cea mai frecventă. Se discută lista cu sponsorul, care ajută la separarea reparațiilor utile de cele care ar face mai mult rău.",
+    capcana: "Justificarea: „dar și ei mi-au făcut”. Pasul 8 nu ține evidența celorlalți și nu e un decont. Reciprocitatea e o discuție legitimă, dar aparține altui context — aici ar anula tot exercițiul.",
+    familie: "Copiii sunt aproape întotdeauna pe listă. Inclusiv pe lista părintelui care nu a băut — pentru anii de absență emoțională petrecuți gestionând criza celuilalt, pentru tăcerile impuse, pentru rolul de adult cerut prea devreme unui copil."
+  },
+  {
+    n: 9, phase: "Reparațiile",
+    text: "Am reparat direct răul făcut acestor persoane, oriunde a fost posibil, cu excepția cazurilor în care asta le-ar fi rănit pe ele sau pe alții.",
+    cere: "Fapte, nu scuze. Reparația poate fi materială (bani întorși, lucruri înlocuite), relațională (o conversație asumată, fără explicații despre boală și fără cerere de absolvire) sau comportamentală — schimbarea susținută în timp, care este, de departe, cea mai credibilă dintre toate.",
+    lucru: "Se pregătește cu sponsorul: cui, când, cum, cu ce cuvinte. Se acceptă dinainte orice reacție, inclusiv refuzul, furia sau tăcerea. Reparația se face pentru că e datorată, nu pentru a obține iertare. Clauza de excepție din text nu e o portiță, ci o obligație etică.",
+    capcana: "Reparația făcută pentru propria ușurare. Exemplul clasic: mărturisirea unei infidelități pentru a scăpa de povară, deși dezvăluirea distruge cealaltă persoană. Exact aici se aplică excepția. Regula de discernământ: dacă reparația te ușurează pe tine și rănește pe altcineva, nu e o reparație.",
+    familie: "Și membrii familiei au reparații de făcut — cel mai des față de copilul care a purtat rolul de țap ispășitor și a fost tratat ani de zile drept problema casei, când problema era în altă parte. O propoziție spusă limpede, târziu, contează mai mult decât pare."
+  },
+  {
+    n: 10, phase: "Practica zilnică",
+    text: "Am continuat să facem inventarul personal și, când greșeam, am recunoscut imediat.",
+    cere: "Trecerea de la reparație la întreținere. Inventarul devine zilnic și scurt, iar recunoașterea devine promptă. Rațiunea e practică: resentimentul, vinovăția și nedreptatea nespuse se acumulează, iar acumularea este combustibilul recăderii. Se descarcă în fiecare seară, cât sunt mici.",
+    lucru: "Cinci minute înainte de culcare: ce am simțit azi, unde am reacționat din tiparul vechi, față de cine am ceva de corectat mâine, ce a mers bine. Unele programe folosesc un formular fix; funcționează la fel de bine un caiet. Corecția se face în 24 de ore, altfel nu se mai face.",
+    capcana: "Transformarea inventarului în autoexaminare anxioasă — o listă zilnică de acuzații de sine, care produce exact starea pe care ar trebui să o prevină. Ultima întrebare, cea despre ce a mers bine, nu e decorativă; ea ține exercițiul într-o formă utilizabilă.",
+    familie: "La fel, cu un adaos: pentru cineva obișnuit să scaneze permanent starea altuia, inventarul de seară este primul exercițiu regulat de atenție îndreptată spre sine."
+  },
+  {
+    n: 11, phase: "Practica zilnică",
+    text: "Am căutat, prin rugăciune și meditație, să ne îmbunătățim contactul conștient cu Dumnezeu, așa cum Îl înțelegem noi, rugându-ne doar să ne arate voia Sa și să ne dea puterea de a o împlini.",
+    cere: "O practică regulată de liniștire și de orientare. În variantă laică: meditație, mindfulness, jurnal, rugăciune, o plimbare tăcută — orice practică ce introduce un spațiu între impuls și acțiune. În termeni clinici, se numește reglare emoțională, și este exact mecanismul care previne recăderea în momentele de vârf.",
+    lucru: "Scurt și zilnic, nu lung și rar. Multe centre includ zece–douăzeci de minute în orarul zilei, tocmai ca deprinderea să existe deja la externare. Partea a doua a pasului — a cere doar îndrumare și putere, nu rezultate anume — e o instrucțiune practică de renunțare la agenda proprie.",
+    capcana: "Abandonarea pentru că „nu simți nimic”. Efectul e cumulativ și nu se măsoară în trăiri, ci în reacții: se vede peste săptămâni, în cât de repede te aprinzi și cât de repede îți revii.",
+    familie: "Identic — și, de obicei, prima formă de îngrijire de sine pe care un membru de familie și-o permite fără să se simtă vinovat, pentru că are eticheta unei practici, nu a unei răsfățări."
+  },
+  {
+    n: 12, phase: "Practica zilnică",
+    text: "Trezindu-ne spiritual ca rezultat al acestor pași, am încercat să transmitem mesajul altor alcoolici și să punem în practică aceste principii în toate domeniile vieții noastre.",
+    cere: "Două lucruri deodată: să ajuți pe altcineva și să trăiești consecvent, nu doar în sala de grup. Partea despre ajutor nu e morală, ci funcțională — a ajuta un alt om aflat la început este, statistic, unul dintre cei mai buni predictori ai menținerii propriei abstinențe.",
+    lucru: "Devii sponsor, deschizi ședințe, faci cafeaua, mergi la spital când te cheamă cineva, răspunzi la telefon la două noaptea. Partea a doua — „în toate domeniile vieții” — e cea care se verifică acasă și la serviciu, nu la întâlniri: aceleași principii aplicate acolo unde nu te vede nimeni din program.",
+    capcana: "„A duce mesajul” transformat în a-i converti pe ceilalți, mai ales pe cei din familie. Tradiția o spune scurt: atracție, nu promovare. Un om schimbat convinge; un om care predică obosește pe toată lumea din jur.",
+    familie: "Același principiu în Al-Anon — și, acasă, renunțarea definitivă la rolul de terapeut al celuilalt. Ceea ce transmiți nu e un discurs, ci felul în care arată viața ta după ce ai încetat să o organizezi în jurul consumului altcuiva."
+  }
+];
+
+(function buildStepper() {
+  const list = document.getElementById("stList");
+  const panel = document.getElementById("stPanel");
+  if (!list || !panel) return;
+
+  list.innerHTML = STEP_GROUPS.map(g => `
+    <div class="st-group">
+      <div class="eyebrow">${g.label}</div>
+      <div class="st-btns">${
+        STEPS.filter(s => s.n >= g.from && s.n <= g.to).map(s =>
+          `<button class="st-btn" type="button" role="tab" aria-selected="false" data-n="${s.n}" aria-label="Pasul ${s.n}">${s.n}</button>`
+        ).join("")
+      }</div>
+    </div>`).join("");
+
+  let current = 1;
+
+  function render(n) {
+    const s = STEPS.find(x => x.n === n);
+    if (!s) return;
+    current = n;
+    list.querySelectorAll(".st-btn").forEach(b =>
+      b.setAttribute("aria-selected", String(Number(b.dataset.n) === n)));
+    panel.innerHTML = `
+      <div class="st-top">
+        <div class="st-n">${s.n}</div>
+        <div class="eyebrow">${s.phase}</div>
+      </div>
+      <p class="st-text">${s.text}</p>
+      <div class="st-blocks">
+        <div class="st-b"><h6>Ce cere de fapt</h6><p>${s.cere}</p></div>
+        <div class="st-b"><h6>Cum se lucrează</h6><p>${s.lucru}</p></div>
+        <div class="st-b"><h6>Capcana frecventă</h6><p>${s.capcana}</p></div>
+      </div>
+      <div class="st-fam"><h6>Același pas, pentru familie (Al-Anon)</h6><p>${s.familie}</p></div>
+      <div class="st-nav">
+        <button class="btn" type="button" data-go="prev"${n === 1 ? " disabled" : ""}>← Pasul anterior</button>
+        <span class="pos">${n} / 12</span>
+        <button class="btn" type="button" data-go="next"${n === 12 ? " disabled" : ""}>Pasul următor →</button>
+      </div>`;
+    panel.querySelectorAll("[data-go]").forEach(b =>
+      b.addEventListener("click", () => {
+        const next = b.dataset.go === "prev" ? current - 1 : current + 1;
+        if (next >= 1 && next <= 12) { render(next); panel.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+      }));
+  }
+
+  list.addEventListener("click", e => {
+    const b = e.target.closest(".st-btn");
+    if (b) render(Number(b.dataset.n));
+  });
+  list.addEventListener("keydown", e => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const next = current + (e.key === "ArrowRight" ? 1 : -1);
+    if (next >= 1 && next <= 12) {
+      e.preventDefault();
+      render(next);
+      list.querySelector(`.st-btn[data-n="${next}"]`).focus();
+    }
+  });
+
+  render(1);
+})();
+
+/* ================= bara de citire + buton sus ================= */
+(function readingUI() {
+  const bar = document.querySelector(".progress i");
+  const top = document.querySelector(".totop");
+  let ticking = false;
+  function update() {
+    const h = document.scrollingElement || document.documentElement;
+    const max = h.scrollHeight - innerHeight;
+    const p = max > 0 ? Math.min(1, h.scrollTop / max) : 0;
+    if (bar) bar.style.width = (p * 100).toFixed(2) + "%";
+    if (top) top.classList.toggle("on", h.scrollTop > 700);
+    ticking = false;
+  }
+  addEventListener("scroll", () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  addEventListener("resize", update, { passive: true });
+  if (top) top.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
+  update();
+})();
+
+/* ================= nav activ ================= */
+(function nav() {
+  const links = [...document.querySelectorAll(".navchips a")];
+  const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      const a = map.get(en.target.id);
+      if (!a) return;
+      if (en.isIntersecting) {
+        links.forEach(l => l.classList.remove("on"));
+        a.classList.add("on");
+      }
+    });
+  }, { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll("main section[id]").forEach(s => obs.observe(s));
+})();
+</script>
+</body>
+</html>
