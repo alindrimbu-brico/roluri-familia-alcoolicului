@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cand cineva bea">
+  <rect width="100" height="100" rx="22" fill="#1A201D"/>
+  <g stroke="#78847C" fill="none" stroke-linecap="round">
+    <path d="M50 13V32M22 32h56M26 32v10M74 32v18" stroke-width="2.4"/>
+  </g>
+  <circle cx="50" cy="13" r="3" fill="#78847C"/>
+  <circle cx="26" cy="54" r="12" fill="#8CBD9B"/>
+  <circle cx="74" cy="68" r="18" fill="#D9AC5B"/>
+</svg>

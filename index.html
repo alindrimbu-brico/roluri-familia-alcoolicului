@@ -3,18 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<title>Roluri în familia alcoolicului | Când cineva bea</title>
+<meta name="description" content="Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<link rel="canonical" href="https://candcinevabea.life/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
 <meta name="color-scheme" content="light dark">
-<meta name="author" content="">
-<meta property="og:type" content="website">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#E7EAE7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121614">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Când cineva bea">
 <meta property="og:locale" content="ro_RO">
+<meta property="og:url" content="https://candcinevabea.life/">
 <meta property="og:title" content="Roluri în familia alcoolicului">
-<meta property="og:description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<meta property="og:description" content="Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<meta property="og:image" content="https://candcinevabea.life/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Diagramă în formă de mobil suspendat: șase discuri colorate atârnate în echilibru, reprezentând rolurile din familia unei persoane care bea.">
+<meta property="article:published_time" content="2026-08-29">
+<meta property="article:modified_time" content="2026-08-29">
+
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Roluri în familia alcoolicului">
-<meta name="twitter:description" content="Ce se întâmplă cu oamenii din jurul unei persoane care bea: cele șase roluri din familia alcoolicului, regulile nescrise, triunghiul dramatic, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
-<title>Roluri în familia alcoolicului</title>
+<meta name="twitter:description" content="Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.">
+<meta name="twitter:image" content="https://candcinevabea.life/og.png">
+<meta name="twitter:image:alt" content="Diagramă în formă de mobil suspendat: șase discuri colorate atârnate în echilibru, reprezentând rolurile din familia unei persoane care bea.">
+
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Alegreya+Sans+SC:wght@400;500;700&display=swap">
@@ -155,7 +177,7 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line-soft);
 }
 .topbar-inner {
-  max-width: 1080px; margin: 0 auto; padding: 10px 24px;
+  max-width: 1240px; margin: 0 auto; padding: 10px 24px;
   display: flex; align-items: center; gap: 18px;
 }
 .brand {
@@ -482,6 +504,33 @@ section.mn {
 }
 .check .mk { color: var(--r-fac); line-height: 1.5; }
 
+/* ---------- intrebari frecvente ---------- */
+.faq { display: flex; flex-direction: column; gap: 10px; }
+.qa { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; }
+.qa[open] { background: var(--surface-2); }
+.qa > summary {
+  list-style: none; cursor: pointer; padding: 18px 22px;
+  display: flex; align-items: baseline; gap: 16px;
+  font-family: Alegreya, Georgia, serif; font-size: 1.16rem; font-weight: 500;
+  transition: color .2s;
+}
+.qa > summary::-webkit-details-marker { display: none; }
+.qa > summary::after { content: "+"; margin-left: auto; color: var(--faint); font-size: 1.35rem; line-height: 1; }
+.qa[open] > summary::after { content: "\2212"; }
+.qa > summary:hover { color: var(--accent-ink); }
+.qa .a { padding: 0 22px 22px; font-size: .96rem; color: var(--ink-soft); max-width: 74ch; }
+
+/* ---------- sari la continut ---------- */
+.skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--accent);
+  border-radius: 3px; padding: 10px 18px; text-decoration: none;
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .1em; font-size: .72rem;
+  transition: top .18s;
+}
+.skip:focus { top: 12px; }
+
 /* ---------- footer ---------- */
 footer { background: var(--bg-deep); border-top: 1px solid var(--line); padding: 58px 0 38px; }
 .foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.3fr; gap: 36px; }
@@ -509,14 +558,170 @@ footer { background: var(--bg-deep); border-top: 1px solid var(--line); padding:
 .foot-meta { display: flex; gap: 18px; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-top: 6px; }
 </style>
 <style>
-/* reset minimal (echivalentul învelișului din Artifacts) */
+/* reset minimal */
 html { color-scheme: light dark; }
 body { margin: 0; }
 img { max-width: 100%; }
 [hidden] { display: none !important; }
 </style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://candcinevabea.life/#website",
+   "url": "https://candcinevabea.life/",
+   "name": "Când cineva bea",
+   "description": "Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.",
+   "inLanguage": "ro-RO"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://candcinevabea.life/#publisher",
+   "name": "Când cineva bea",
+   "url": "https://candcinevabea.life/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://candcinevabea.life/icon-512.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "Article",
+   "@id": "https://candcinevabea.life/#article",
+   "isPartOf": {
+    "@id": "https://candcinevabea.life/#website"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://candcinevabea.life/"
+   },
+   "headline": "Roluri în familia alcoolicului",
+   "description": "Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.",
+   "inLanguage": "ro-RO",
+   "datePublished": "2026-08-29",
+   "dateModified": "2026-08-29",
+   "author": {
+    "@id": "https://candcinevabea.life/#publisher"
+   },
+   "publisher": {
+    "@id": "https://candcinevabea.life/#publisher"
+   },
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://candcinevabea.life/og.png",
+    "width": 1200,
+    "height": 630
+   },
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Alcoolism"
+    },
+    {
+     "@type": "Thing",
+     "name": "Codependență"
+    },
+    {
+     "@type": "Thing",
+     "name": "Terapie de familie"
+    },
+    {
+     "@type": "Thing",
+     "name": "Modelul Minnesota"
+    }
+   ],
+   "citation": [
+    "Wegscheider-Cruse, S. (1981). Another Chance: Hope and Health for the Alcoholic Family.",
+    "Black, C. (1981). It Will Never Happen to Me.",
+    "Karpman, S. (1968). Fairy Tales and Script Drama Analysis.",
+    "Woititz, J. G. (1983). Adult Children of Alcoholics.",
+    "Kelly, J. F., Humphreys, K., & Ferri, M. (2020). Alcoholics Anonymous and other 12-step programs for alcohol use disorder. Cochrane Database of Systematic Reviews. doi:10.1002/14651858.CD012880.pub2"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://candcinevabea.life/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Partenerul meu bea. Ce pot face concret, chiar de azi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Trei lucruri, și niciunul nu depinde de decizia lui. Vorbește cu cineva din afara casei — un prieten, un terapeut, un grup Al-Anon; secretul e mecanismul care ține totul închis. Încetează să acoperi consecințele — nu mai suna la serviciu, nu mai plăti datoriile făcute când bea. Ocupă-te de tine — somn, mâncare, o oră pe săptămână care e a ta. Sună egoist și e exact invers: e singura parte a sistemului asupra căreia ai control real."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cum îl conving să meargă la tratament?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Prin argumente, aproape niciodată — negarea nu e lipsă de informație, e o formă de anestezie, iar dovezile o întăresc. Ce funcționează, în ordinea asta: consecințele lăsate să existe, o ofertă concretă și imediată (o programare deja făcută, drumul asigurat), fermitate fără dispreț, și răbdare pentru momentul în care cere singur. Cei mai mulți oameni ajung la tratament nu convinși, ci rămași fără cineva care să le absoarbă consecințele."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ce le spun copiilor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Adevărul, pe măsura vârstei, în cuvinte simple: „Tata are o boală care se numește alcoolism. Nu e din vina ta. Nu o poți repara tu. Și nu ești singur cu asta.” Tăcerea nu îi protejează — ei văd oricum, iar în lipsa unei explicații își construiesc una proprie, în care de obicei vina e a lor. Un copil are nevoie de trei lucruri: să știe că nu e vinovat, să știe că e în siguranță și să aibă cel puțin un adult de încredere cu care poate vorbi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ce înseamnă „codependență” și cum știu dacă mă privește?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "E tiparul în care viața ta se organizează în jurul consumului altcuiva: îi anticipezi stările, îi gestionezi consecințele, îți măsori valoarea prin cât de bine reușești să ții totul în picioare. Semnele obișnuite: minți pentru el, nu mai știi ce vrei tu, te simți responsabil pentru starea lui și epuizat permanent. Nu e un defect de caracter și nu e o boală — e o adaptare la o situație imposibilă, care se poate desface."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "De ce mă simt vinovat când pun o limită?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pentru că, într-un sistem construit pe rolul tău de a repara, o limită se simte ca o trădare — și cei din jur o vor trata ca atare la început. Vinovăția nu e un semnal că greșești; e semnalul că schimbi ceva. O limită nu e o amenințare adresată celuilalt, ci o decizie despre tine: nu ce va face el, ci ce faci tu dacă se întâmplă. Iar o limită anunțată și nerespectată face mai mult rău decât una niciodată anunțată."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cât durează un tratament și ce urmează după?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Într-un program de tip Minnesota: câteva zile de dezintoxicare medicală, apoi între patru și douăsprezece săptămâni de program intensiv, un program separat pentru familie și — partea decisivă — șase până la douăzeci și patru de luni de post-cură ambulatorie. Cele „28 de zile” din tradiție nu au bază științifică; sunt o convenție administrativă. Etapa care decide statistic rezultatul e post-cura, și e cea mai des sărită."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A avut o recădere. Înseamnă că tot ce s-a făcut a fost degeaba?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nu. Într-o boală cronică, recăderea este un eveniment previzibil, care se planifică din timp — nu o dovadă că omul „n-a vrut destul”. Ce contează e cât de repede se reia legătura cu programul și ce anume a precedat recăderea, pentru că acolo e informația utilă. Un centru care tratează recăderea ca pe o trădare morală nu și-a înțeles propriul model. Perioada cu cel mai mare risc sunt primele 90 de zile după externare."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Refuză orice ajutor. Mai pot face ceva?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Da — recuperarea ta. Nu ca premiu de consolare, ci pentru că e singurul punct din sistem în care schimbarea e posibilă acum. Grupurile Al-Anon primesc oameni ai căror apropiați nu vor nimic; terapia individuală la fel. Iar când o familie încetează să mai compenseze, realitatea consumului devine vizibilă pentru cel care bea — de multe ori pentru prima dată. Nu e o strategie de manipulare; e consecința firească a faptului că ai încetat să duci o greutate care nu e a ta."
+     }
+    }
+   ],
+   "isPartOf": {
+    "@id": "https://candcinevabea.life/#website"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Sari la conținut</a>
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">Roluri în familia <span>alcoolicului</span></div>
@@ -525,17 +730,18 @@ img { max-width: 100%; }
       <a href="#reguli">Regulile</a>
       <a href="#roluri">Rolurile</a>
       <a href="#triunghi">Triunghiul</a>
-      <a href="#adulti">Copiii adulți</a>
-      <a href="#vindecare">Vindecarea</a>
+      <a href="#adulti">Copiii</a>
+      <a href="#vindecare">Vindecare</a>
       <a href="#minnesota">Minnesota</a>
       <a href="#test">Recunoaștere</a>
+      <a href="#intrebari">Întrebări</a>
       <a href="#resurse">Ajutor</a>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"><i></i></div>
 </header>
 
-<main>
+<main id="main">
 <div class="wrap">
 
   <section class="hero" id="top">
@@ -837,6 +1043,49 @@ img { max-width: 100%; }
     </div>
   </section>
 
+  <!-- ============ INTREBARI ============ -->
+  <section id="intrebari">
+    <div class="sec-head">
+      <div class="eyebrow">Întrebări frecvente</div>
+      <h2>Ce întreabă oamenii cel mai des</h2>
+      <p>Opt întrebări pe care oamenii le tastează, de obicei noaptea, într-o căutare pe telefon. Răspunsuri scurte și cinstite — restul paginii le desfășoară.</p>
+    </div>
+    <div class="faq">
+      <details class="qa">
+        <summary>Partenerul meu bea. Ce pot face concret, chiar de azi?</summary>
+        <div class="a">Trei lucruri, și niciunul nu depinde de decizia lui. <strong>Vorbește cu cineva din afara casei</strong> — un prieten, un terapeut, un grup Al-Anon; secretul e mecanismul care ține totul închis. <strong>Încetează să acoperi consecințele</strong> — nu mai suna la serviciu, nu mai plăti datoriile făcute când bea. <strong>Ocupă-te de tine</strong> — somn, mâncare, o oră pe săptămână care e a ta. Sună egoist și e exact invers: e singura parte a sistemului asupra căreia ai control real.</div>
+      </details>
+      <details class="qa">
+        <summary>Cum îl conving să meargă la tratament?</summary>
+        <div class="a">Prin argumente, aproape niciodată — negarea nu e lipsă de informație, e o formă de anestezie, iar dovezile o întăresc. Ce funcționează, în ordinea asta: consecințele lăsate să existe, o ofertă concretă și imediată (o programare deja făcută, drumul asigurat), fermitate fără dispreț, și răbdare pentru momentul în care cere singur. Cei mai mulți oameni ajung la tratament nu convinși, ci rămași fără cineva care să le absoarbă consecințele.</div>
+      </details>
+      <details class="qa">
+        <summary>Ce le spun copiilor?</summary>
+        <div class="a">Adevărul, pe măsura vârstei, în cuvinte simple: <em>„Tata are o boală care se numește alcoolism. Nu e din vina ta. Nu o poți repara tu. Și nu ești singur cu asta.”</em> Tăcerea nu îi protejează — ei văd oricum, iar în lipsa unei explicații își construiesc una proprie, în care de obicei vina e a lor. Un copil are nevoie de trei lucruri: să știe că nu e vinovat, să știe că e în siguranță și să aibă cel puțin un adult de încredere cu care poate vorbi.</div>
+      </details>
+      <details class="qa">
+        <summary>Ce înseamnă „codependență” și cum știu dacă mă privește?</summary>
+        <div class="a">E tiparul în care viața ta se organizează în jurul consumului altcuiva: îi anticipezi stările, îi gestionezi consecințele, îți măsori valoarea prin cât de bine reușești să ții totul în picioare. Semnele obișnuite: minți pentru el, nu mai știi ce vrei tu, te simți responsabil pentru starea lui și epuizat permanent. Nu e un defect de caracter și nu e o boală — e o adaptare la o situație imposibilă, care se poate desface.</div>
+      </details>
+      <details class="qa">
+        <summary>De ce mă simt vinovat când pun o limită?</summary>
+        <div class="a">Pentru că, într-un sistem construit pe rolul tău de a repara, o limită se simte ca o trădare — și cei din jur o vor trata ca atare la început. Vinovăția nu e un semnal că greșești; e semnalul că schimbi ceva. O limită nu e o amenințare adresată celuilalt, ci o decizie despre tine: nu ce va face el, ci ce faci tu dacă se întâmplă. Iar o limită anunțată și nerespectată face mai mult rău decât una niciodată anunțată.</div>
+      </details>
+      <details class="qa">
+        <summary>Cât durează un tratament și ce urmează după?</summary>
+        <div class="a">Într-un program de tip Minnesota: câteva zile de dezintoxicare medicală, apoi între patru și douăsprezece săptămâni de program intensiv, un program separat pentru familie și — partea decisivă — șase până la douăzeci și patru de luni de post-cură ambulatorie. Cele „28 de zile” din tradiție nu au bază științifică; sunt o convenție administrativă. Etapa care decide statistic rezultatul e post-cura, și e cea mai des sărită.</div>
+      </details>
+      <details class="qa">
+        <summary>A avut o recădere. Înseamnă că tot ce s-a făcut a fost degeaba?</summary>
+        <div class="a">Nu. Într-o boală cronică, recăderea este un eveniment previzibil, care se planifică din timp — nu o dovadă că omul „n-a vrut destul”. Ce contează e cât de repede se reia legătura cu programul și ce anume a precedat recăderea, pentru că acolo e informația utilă. Un centru care tratează recăderea ca pe o trădare morală nu și-a înțeles propriul model. Perioada cu cel mai mare risc sunt primele 90 de zile după externare.</div>
+      </details>
+      <details class="qa">
+        <summary>Refuză orice ajutor. Mai pot face ceva?</summary>
+        <div class="a">Da — recuperarea ta. Nu ca premiu de consolare, ci pentru că e singurul punct din sistem în care schimbarea e posibilă acum. Grupurile Al-Anon primesc oameni ai căror apropiați nu vor nimic; terapia individuală la fel. Iar când o familie încetează să mai compenseze, realitatea consumului devine vizibilă pentru cel care bea — de multe ori pentru prima dată. Nu e o strategie de manipulare; e consecința firească a faptului că ai încetat să duci o greutate care nu e a ta.</div>
+      </details>
+    </div>
+  </section>
+
   <!-- ============ RESURSE ============ -->
   <section id="resurse">
     <div class="sec-head">
@@ -905,6 +1154,7 @@ img { max-width: 100%; }
           <li><a href="#minnesota">Modelul Minnesota</a></li>
           <li><a href="#minnesota">Cei doisprezece pași</a></li>
           <li><a href="#test">În ce rol mă recunosc</a></li>
+          <li><a href="#intrebari">Întrebări frecvente</a></li>
           <li><a href="#resurse">Unde găsești ajutor</a></li>
         </ul>
       </div>

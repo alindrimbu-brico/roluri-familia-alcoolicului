@@ -1,9 +1,9 @@
-# Roluri în familia alcoolicului
+# Când cineva bea
 
 Un site static, într-un singur fișier, despre ce se întâmplă cu oamenii din jurul unei persoane
 dependente de alcool — și despre ce se poate schimba, începând cu ei.
 
-**Live:** _(se completează după activarea GitHub Pages)_
+**Live:** https://candcinevabea.life/
 
 ---
 
@@ -19,6 +19,7 @@ dependente de alcool — și despre ce se poate schimba, începând cu ei.
 | **Drumul spre vindecare** | Cele trei „nu"-uri, detașarea cu iubire, limitele, criza de după oprire |
 | **Modelul Minnesota** | Istoric, convingeri fondatoare, cele șase faze de tratament, o zi în program, cei doisprezece pași într-un explorator interactiv, săptămâna familiei, dovezile Cochrane 2020, limitele modelului, listă de verificare pentru alegerea unui centru |
 | **Recunoaștere** | Un chestionar de auto-reflecție, explicit nediagnostic |
+| **Întrebări frecvente** | Opt întrebări reale, cu răspunsuri scurte |
 | **Resurse** | Al-Anon, Alateen, Alcoolicii Anonimi, psihoterapie, linii de urgență din România |
 
 ## Cum e construit
@@ -29,35 +30,54 @@ Un singur fișier `index.html`, fără build, fără dependențe de rulare, făr
 - Tipografie: familia [Alegreya](https://fonts.google.com/specimen/Alegreya) (Alegreya, Alegreya Sans, Alegreya Sans SC), încărcată din Google Fonts, cu suport complet pentru diacriticele românești
 - Diagramele sunt SVG generat în pagină — fără imagini externe, fără biblioteci de grafică
 - Temă deschisă și închisă, ambele proiectate explicit (`prefers-color-scheme`)
-- Responsiv, cu navigare la tastatură și stări de focus vizibile
+- Responsiv, cu navigare la tastatură, link „sari la conținut" și stări de focus vizibile
 - Respectă `prefers-reduced-motion`
 - Fără cookie-uri, fără analytics, fără urmărire
 
-## Rulare locală
+## Structura fișierelor
 
-Fișierul se deschide direct în browser:
-
-```bash
-git clone https://github.com/UTILIZATOR/REPO.git
-cd REPO
-# deschide index.html în browser
+```
+index.html            pagina, completă și autonomă
+404.html              pagina de eroare
+CNAME                 domeniul propriu pentru GitHub Pages
+robots.txt            + trimitere către sitemap
+sitemap.xml
+site.webmanifest      nume, culori și pictograme pentru instalare pe telefon
+og.png                previzualizarea pentru rețele sociale (1200×630)
+favicon.svg           pictograma, vectorial
+favicon.ico           pictograma, 16/32/48 px
+favicon-32.png
+apple-touch-icon.png  180×180, pentru iOS
+icon-192.png
+icon-512.png
 ```
 
-Sau, pentru un server local:
+## Indexare și date structurate
+
+Pagina declară `schema.org` sub forma unui `@graph` cu patru noduri: `WebSite`, `Organization`,
+`Article` (cu `citation` către sursele bibliografice) și `FAQPage` generat din aceleași texte care
+apar vizibil în secțiunea de întrebări frecvente — deci datele structurate nu pot ajunge niciodată
+în dezacord cu ce citește omul.
+
+Restul: `canonical`, `robots` cu `max-image-preview:large`, Open Graph și Twitter Card complete cu
+imagine de 1200×630, `theme-color` separat pentru temă deschisă și închisă, `lang="ro"`, un singur
+`h1` și ierarhie corectă de titluri.
+
+## Rulare locală
 
 ```bash
+git clone https://github.com/alindrimbu-brico/roluri-familia-alcoolicului.git
+cd roluri-familia-alcoolicului
 python3 -m http.server 8000
 # http://localhost:8000
 ```
 
 ## Publicare
 
-Publicat prin **GitHub Pages** din ramura `main`, directorul rădăcină
-(*Settings → Pages → Source: Deploy from a branch → main / (root)*).
+**GitHub Pages**, din ramura `main`, directorul rădăcină
+(*Settings → Pages → Source: Deploy from a branch → main / (root)*), cu domeniu propriu prin `CNAME`.
 
 ## Surse și fundamentare
-
-Conținutul sintetizează modele clinice consacrate:
 
 - **Sharon Wegscheider-Cruse** — rolurile din familia alcoolică (*Another Chance: Hope and Health for the Alcoholic Family*, 1981)
 - **Claudia Black** — regulile nescrise ale familiei (*It Will Never Happen to Me*, 1981)

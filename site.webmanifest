@@ -1,0 +1,14 @@
+{
+ "name": "Când cineva bea",
+ "short_name": "Când cineva bea",
+ "lang": "ro",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#121614",
+ "theme_color": "#121614",
+ "description": "Cele șase roluri din familia unei persoane care bea, modelul Minnesota și cei doisprezece pași, drumul spre vindecare și resurse de sprijin din România.",
+ "icons": [
+  { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+ ]
+}
