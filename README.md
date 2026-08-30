@@ -3,7 +3,7 @@
 Un site static, într-un singur fișier, despre ce se întâmplă cu oamenii din jurul unei persoane
 dependente de alcool — și despre ce se poate schimba, începând cu ei.
 
-**Live:** https://candcinevabea.life/
+**Live:** https://candcinevabea.life/ · **English version:** https://candcinevabea.life/en/
 
 ---
 
@@ -37,13 +37,15 @@ Un singur fișier `index.html`, fără build, fără dependențe de rulare, făr
 ## Structura fișierelor
 
 ```
-index.html            pagina, completă și autonomă
+index.html            pagina în română, completă și autonomă
+en/index.html         versiunea în engleză, construită din același șablon
 404.html              pagina de eroare
 CNAME                 domeniul propriu pentru GitHub Pages
 robots.txt            + trimitere către sitemap
 sitemap.xml
 site.webmanifest      nume, culori și pictograme pentru instalare pe telefon
-og.png                previzualizarea pentru rețele sociale (1200×630)
+og.png                previzualizarea pentru rețele sociale, română (1200×630)
+og-en.png             previzualizarea pentru rețele sociale, engleză
 favicon.svg           pictograma, vectorial
 favicon.ico           pictograma, 16/32/48 px
 favicon-32.png
@@ -51,6 +53,17 @@ apple-touch-icon.png  180×180, pentru iOS
 icon-192.png
 icon-512.png
 ```
+
+## Bilingv
+
+Două pagini separate, nu un comutator JavaScript: `/` în română și `/en/` în engleză, fiecare cu
+`canonical`, `og:locale` și date structurate proprii, legate între ele prin `hreflang`
+(`ro`, `en`, `x-default` → română). Google indexează astfel fiecare versiune separat și o servește
+publicului potrivit. Comutatorul din antet e format din două legături obișnuite.
+
+Ambele pagini se generează din același șablon, prin `build.py`, dintr-o hartă de traducere — deci
+structura, stilurile și JavaScript-ul sunt garantat identice, iar o modificare de design nu poate
+rămâne aplicată doar într-o limbă.
 
 ## Indexare și date structurate
 
