@@ -544,6 +544,20 @@ section.mn {
 .theme:hover { color: var(--ink); background: var(--surface-2); }
 .theme svg { width: 16px; height: 16px; display: block; }
 
+/* ---------- source note ---------- */
+.srcnote {
+  margin-top: 24px; padding: 18px 22px 20px; max-width: 78ch;
+  background: var(--surface); border: 1px solid var(--line);
+  border-left: 3px solid var(--accent); border-radius: 3px;
+  display: flex; flex-direction: column; gap: 9px;
+}
+.srcnote b {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .11em; font-size: .69rem; font-weight: 700; color: var(--accent-ink);
+}
+.srcnote p { font-size: .92rem; color: var(--ink-soft); }
+.srcnote a { color: var(--accent-ink); text-underline-offset: 3px; }
+
 /* ---------- comutator de limba ---------- */
 .lang { display: flex; align-items: center; gap: 2px; flex: none; margin-left: 10px;
   padding-left: 10px; border-left: 1px solid var(--line); }
@@ -1017,6 +1031,13 @@ img { max-width: 100%; }
     <div class="stepper">
       <div class="st-list" id="stList"></div>
       <div class="st-panel" id="stPanel" role="region" aria-live="polite"></div>
+    </div>
+
+    <div class="srcnote">
+      <b>Official source</b>
+      <p>The Twelve Steps belong to <strong>Alcoholics Anonymous World Services, Inc.</strong>, which reserves all rights in them. The descriptions above are our own wording, written to explain what each step asks — they neither reproduce nor replace the official text.</p>
+      <p>The original text can be read in full at <a href="https://www.aa.org/twelve-steps-alcoholics-anonymous" target="_blank" rel="noopener">aa.org</a>, and in Romanian on the site of <a href="https://alcooliciianonimi.ro/" target="_blank" rel="noopener">Alcoholics Anonymous Romania</a>.</p>
+      <p>This page is not affiliated with Alcoholics Anonymous, does not represent its views, and is not endorsed by it. The programme is mentioned for informational purposes only.</p>
     </div>
 
     <h4 class="mn-h">The family week</h4>

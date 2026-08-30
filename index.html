@@ -544,6 +544,20 @@ section.mn {
 .theme:hover { color: var(--ink); background: var(--surface-2); }
 .theme svg { width: 16px; height: 16px; display: block; }
 
+/* ---------- nota de sursa ---------- */
+.srcnote {
+  margin-top: 24px; padding: 18px 22px 20px; max-width: 78ch;
+  background: var(--surface); border: 1px solid var(--line);
+  border-left: 3px solid var(--accent); border-radius: 3px;
+  display: flex; flex-direction: column; gap: 9px;
+}
+.srcnote b {
+  font-family: "Alegreya Sans SC", sans-serif; text-transform: uppercase;
+  letter-spacing: .11em; font-size: .69rem; font-weight: 700; color: var(--accent-ink);
+}
+.srcnote p { font-size: .92rem; color: var(--ink-soft); }
+.srcnote a { color: var(--accent-ink); text-underline-offset: 3px; }
+
 /* ---------- comutator de limba ---------- */
 .lang { display: flex; align-items: center; gap: 2px; flex: none; margin-left: 10px;
   padding-left: 10px; border-left: 1px solid var(--line); }
@@ -1017,6 +1031,13 @@ img { max-width: 100%; }
     <div class="stepper">
       <div class="st-list" id="stList"></div>
       <div class="st-panel" id="stPanel" role="region" aria-live="polite"></div>
+    </div>
+
+    <div class="srcnote">
+      <b>Sursa oficială</b>
+      <p>Cei Doisprezece Pași aparțin <strong>Alcoholics Anonymous World Services, Inc.</strong>, care își rezervă toate drepturile asupra lor. Descrierile de mai sus sunt formulările noastre, scrise ca să explice ce cere fiecare pas — nu reproduc și nu înlocuiesc textul oficial.</p>
+      <p>Textul original poate fi citit integral la <a href="https://www.aa.org/twelve-steps-alcoholics-anonymous" target="_blank" rel="noopener">aa.org</a>, iar în limba română pe site-ul <a href="https://alcooliciianonimi.ro/" target="_blank" rel="noopener">Alcoolicii Anonimi România</a>.</p>
+      <p>Pagina aceasta nu este afiliată cu Alcoholics Anonymous, nu îi reprezintă punctul de vedere și nu este aprobată de organizație. Menționarea programului are scop exclusiv informativ.</p>
     </div>
 
     <h4 class="mn-h">Săptămâna familiei</h4>
