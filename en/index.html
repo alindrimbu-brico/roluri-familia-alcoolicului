@@ -534,6 +534,16 @@ section.mn {
 }
 .skip:focus { top: 12px; }
 
+/* ---------- comutator de tema ---------- */
+.tools { display: flex; align-items: center; flex: none; margin-left: 4px; }
+.theme {
+  width: 30px; height: 30px; display: grid; place-items: center;
+  background: transparent; border: 1px solid transparent; border-radius: 999px;
+  color: var(--faint); cursor: pointer; transition: color .2s, background .2s;
+}
+.theme:hover { color: var(--ink); background: var(--surface-2); }
+.theme svg { width: 16px; height: 16px; display: block; }
+
 /* ---------- comutator de limba ---------- */
 .lang { display: flex; align-items: center; gap: 2px; flex: none; margin-left: 10px;
   padding-left: 10px; border-left: 1px solid var(--line); }
@@ -572,6 +582,16 @@ footer { background: var(--bg-deep); border-top: 1px solid var(--line); padding:
 .foot-bottom strong { color: var(--muted); font-weight: 500; }
 .foot-meta { display: flex; gap: 18px; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-top: 6px; }
 </style>
+
+<script>
+/* apply the chosen theme before rendering, to avoid a flash */
+(function () {
+  try {
+    var t = localStorage.getItem("tema");
+    if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+})();
+</script>
 <style>
 /* reset minimal */
 html { color-scheme: light dark; }
@@ -753,6 +773,9 @@ img { max-width: 100%; }
       <a href="#resurse">Help</a>
     </nav>
     <div class="lang"><a href="/" hreflang="ro" lang="ro" title="Versiunea în română">RO</a><a href="/en/" aria-current="true" hreflang="en" lang="en" title="English version">EN</a></div>
+    <div class="tools">
+      <button class="theme" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </div>
   </div>
   <div class="progress" aria-hidden="true"><i></i></div>
 </header>
@@ -1715,6 +1738,48 @@ const STEPS = [
   addEventListener("resize", update, { passive: true });
   if (top) top.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
   update();
+})();
+
+/* ================= theme toggle ================= */
+(function themeToggle() {
+  const btn = document.getElementById("themeBtn");
+  if (!btn) return;
+  const ICON = {
+    light: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+    dark:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
+    auto:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>'
+  };
+  const LABEL = {
+    auto:  "Theme follows your system setting. Click for light theme.",
+    light: "Light theme. Click for dark theme.",
+    dark:  "Dark theme. Click to follow your system setting again."
+  };
+  const NEXT = { auto: "light", light: "dark", dark: "auto" };
+
+  function current() {
+    try { return localStorage.getItem("tema") || "auto"; } catch (e) { return "auto"; }
+  }
+  function apply(mode) {
+    const root = document.documentElement;
+    if (mode === "auto") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", mode);
+    try {
+      if (mode === "auto") localStorage.removeItem("tema");
+      else localStorage.setItem("tema", mode);
+    } catch (e) {}
+    btn.innerHTML = ICON[mode];
+    btn.setAttribute("aria-label", LABEL[mode]);
+    btn.title = LABEL[mode];
+    // the browser bar on mobile follows the manual choice
+    let tc = document.getElementById("tc-manual");
+    if (mode === "auto") { if (tc) tc.remove(); }
+    else {
+      if (!tc) { tc = document.createElement("meta"); tc.id = "tc-manual"; tc.name = "theme-color"; document.head.appendChild(tc); }
+      tc.content = mode === "dark" ? "#121614" : "#E7EAE7";
+    }
+  }
+  apply(current());
+  btn.addEventListener("click", () => apply(NEXT[current()]));
 })();
 
 /* ================= nav activ ================= */
